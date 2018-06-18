@@ -1,0 +1,1 @@
+To resolve Homeworld Remastered balance issues, bugs, and enhance multiplayer and singleplayer while respecting Gearbox's direction, and the feel of Relic's classics.
