@@ -86,7 +86,7 @@
 
 ## Kushan Scout (`kus_scout`)
 ### 2.205 Campaign
-- maxhealth = 60
+- maxhealth = ***Value does not exist***
 - sideArmourDamage = ***Value does not exist***
 - rearArmourDamage = ***Value does not exist***
 - prmSensorRange = 5000
@@ -98,6 +98,33 @@
 - prmSensorRange = 9000
 - secSensorRange = 11000
 
+## Kushan Sensor Array (`kus_sensorarray`)
+### 2.205 Campaign
+- maxhealth = ***Value does not exist***
+- sideArmourDamage = ***Value does not exist***
+- rearArmourDamage = ***Value does not exist***
+- secSensorRange = 100000
+- canPing = 0
+### 2.205 Skirmish & Multiplayer
+- maxhealth = 5500
+- sideArmourDamage = 1.0
+- rearArmourDamage = 1.0
+- secSensorRange = 17000
+- canPing = 1
+
+## Taiidan Gravitywell Generator (`tai_gravwellgenerator`)
+### 2.205 Campaign
+- maxhealth: ***Value does not exist***
+- sideArmourDamage: ***Value does not exist***
+- rearArmourDamage: ***Value does not exist***
+- DockFamily = "Controller"
+### 2.205 Skirmish & Multiplayer
+- maxhealth: 18000
+- sideArmourDamage: 1.2
+- rearArmourDamage: 1.2
+- DockFamily = "SuperCap"
+
+## Taiidan Missile Destroyer (`tai_missiledestroyer`)
 
 
 ***
