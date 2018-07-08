@@ -289,7 +289,7 @@ Values to search in `.ship` files:
 - sideArmourDamage = 1.0
 - rearArmourDamage = 1.0
 
-## Vaygr Gun Platform (`vgr_weaponplatform_gun`)
+## Vaygr Missile Platform (`vgr_weaponplatform_missile`)
 ### 2.205 Campaign
 - maxhealth = 6500
 - sideArmourDamage = 0.85
