@@ -1,4 +1,6 @@
 Generally order a ship's stat changes like so:
+- Research Cost
+- Research Time
 - Cost
 - Build Time
 - Speed
