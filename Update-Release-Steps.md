@@ -1,5 +1,6 @@
 When releasing a new version:
 
+* Update build number in main menu.
 * Compare files to v2.1 to find files that have no changes, and remove as needed. Note: some may be intended to over-ride campaign.big versions of the files.
 * Review all changes, and consider how they may impact other aspects of the game. Consider potential problems.
 * Test starting a SP mission and a Skirmish game.
