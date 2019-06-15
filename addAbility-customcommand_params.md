@@ -1,5 +1,6 @@
 This is all Fear has been able to discover:
 
+```
 addAbility
 (
 	NewShipType,
@@ -24,3 +25,4 @@ addAbility
 	<display_custom> 		: boolean,	// if 0 (false), the ability will not display its custom icon or name and defaults will be used
 	<unknown> 			: unknown 	// ??
 )
+```
