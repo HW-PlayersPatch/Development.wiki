@@ -1,5 +1,6 @@
 When releasing a new version:
 
+* Search for !!! in code, this indicates something needs work
 * Update build number in main menu.
 * If deploying test build, update the patch name on the main menu and in the gametypes.
 * Compare files to v2.1 to find files that have no changes, and remove as needed. Note: some may be intended to over-ride campaign.big versions of the files.
