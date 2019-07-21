@@ -1,6 +1,7 @@
 Values to search in `.ship` files:
 - getShipNum
 - getShipStr
+Also see: leveldata\campaign\rules\singleplayeroptions\props\default.lua
 
 ## Hiigaran Mothership (`hgn_mothership`)
 ### 2.205 Campaign
