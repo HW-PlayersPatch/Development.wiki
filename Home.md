@@ -1,1 +1,1 @@
-Welcome to the 2.3 wiki!
+Welcome to the Players Patch wiki!
