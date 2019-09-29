@@ -5,13 +5,17 @@ Generally order a ship's stat changes like so:
 - Build Time
 - Speed
 - Health
-- Weapon
 - Other
+- Weapon
 
 Percent changed is determined with New Value/Old Value = %. For example:
-- Cost 20->25 +25% (25/20)
-- Cost 25->20 -20% (20/25)
+- Cost 20->25 +25%
+  - (25 / 20) - 1 = +0.25
+- Cost 25->20 -20%
+  - (20 / 25) - 1 = -0.20
 
 When describing SideArmourDamage Changes:
-- SideArmourDamage: 0.8->1.0 +25%. Instead say: Armour -25% (Effective Health ?->? +?%)
-- SideArmourDamage: 1.2->1.0 -17%. Instead say: Armour +17% (Effective Health ?->? +?%)
+- SideArmourDamage: 0.8->1.0 +25%.
+  - Instead say: Armor -25% (removed a hidden multiplier)
+- SideArmourDamage: 1.2->1.0 -17%.
+  - Instead say: Armor +17% (removed a hidden multiplier)
