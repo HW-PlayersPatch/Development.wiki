@@ -1,11 +1,11 @@
-#### Death/Scuttle Damage Radius
-> *Scuttling motherships is insanely difficult to react to, and effects different races in very different ways. This is a creative strategy and should definitely still be achievable, however opponents should have the ability to respond within a reasonable time window rather than half a second.*
-* **Motherships:**
-  * **Death damage radius:** `2175 => 1500` (-31.1%)
-  * **Scuttle damage radius:** `4350 => 3000` (-31.1%)
+#### Bombers
+> *With the overall improvement to anti-fighter measures across many unit classes, both ints and bombers have felt the strain. While ints have been checked well, the already-underused bombers need a little love.*
+* **Speed:** `279 -> 300` (+7.3%)
+* **Weapons:**
+	* **All bombs now have same projectile speed:** `1200 => 1800` (+50.0%)
 
-#### Death/Scuttle Damage Radius
-> Scuttling motherships is insanely difficult to react to, and effects different races in very different ways. This is a creative strategy and should definitely still be achievable, however opponents should have the ability to respond within a reasonable time window rather than half a second.
-* Motherships:
-  * Death damage radius: `2175 -> 1500` (-31%)
-  * Scuttle damage radius: `4350 -> 3000` (-31%)
+#### Bombers
+> *With the overall improvement to anti-fighter measures across many unit classes, both ints and bombers have felt the strain. While ints have been checked well, the already-underused bombers need a little love.*
+* Speed: `279 -> 300` (+7%)
+* Weapons:
+	* All bombs now have same projectile speed: `1200 -> 1800` (+50%)
