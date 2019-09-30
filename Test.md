@@ -3,6 +3,6 @@
 * **Motherships:**
   * **Death damage radius:** `2175 => 1500` (-25.6%)
   * **Scuttle damage radius:** `4350 => 3000` (-31%)
-* **Shipyards:**
-  * **Death damage radius:** `1613 => 1200` (-26%)
-  * **Scuttle damage radius:** `3225 => 2400` (-26%)
+* Shipyards:
+  * Death damage radius: `1613 => 1200` (-26%)
+  * Scuttle damage radius: `3225 => 2400` (-26%)
