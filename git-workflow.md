@@ -25,3 +25,6 @@ As there's so few of us and the project is small, it's enough to take the 'naive
     1. its generally a good idea to delete your local branch also, or you'll end up with a bunch of old branches with no remotes
 
 There's a lot to take in, but just be cool and take it step by step. Ask if you need help (or google it!).
+
+Note:
+Its a good idea to squash a feature branch into the dev branch. But do not squash dev into master, just merge all commits from dev into master.
