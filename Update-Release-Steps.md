@@ -1,7 +1,8 @@
-When releasing a new version:
+If releasing a test build:
+* Set the patch name to "Test" on the main menu and in the rule gametypes.
 
-* Update build number in main menu.
-* If deploying a test build, differentiate the patch name on the main menu and in the gametypes.
+When releasing a new version:
+* Update build number in the main menu.
 * Search for !!! in code, this indicates something needs work
 * Compare files to v2.1 to find files that have no changes, and remove as needed. Some files may be intended to over-ride campaign.big versions of the files, like the Hiigaran research files. So check if these files were included in the prior build release too and keep if needed.
 * Review all changes, and consider how they may impact other aspects of the game. Consider potential problems.
