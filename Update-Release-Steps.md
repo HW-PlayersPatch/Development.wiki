@@ -9,4 +9,8 @@ When releasing a new version:
 * Run script to generate Production Time files.
 * Test starting a SP mission and a Skirmish game.
 * Test a couple MP games online for syncs.
-* etc.
+* Create build change list
+* Update full change list
+* Update Steam
+* Package for GOG
+* Promote/thank contributors
