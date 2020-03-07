@@ -12,5 +12,7 @@ When releasing a new version:
 * Create build change list
 * Update full change list
 * Update Steam
-* Package for GOG
+* Create GOG release
 * Promote/thank contributors
+* Update balance files
+* Git release commit, and prep for next build.
