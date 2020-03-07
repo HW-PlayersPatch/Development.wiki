@@ -15,4 +15,5 @@ When releasing a new version:
 * Create GOG release
 * Promote/thank contributors
 * Update balance files
-* Git release commit, and prep for next build.
+* Pull dev into master as a build release.
+* Increment the build number on dev, to prep for the next build.
