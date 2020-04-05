@@ -1,6 +1,3 @@
-# Balance Testing Information
-
-
 ## Methods
 * Gearbox Balance Screen
     * This is the best solution, however its currently only available in the internal developer version of the game.
