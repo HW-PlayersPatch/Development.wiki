@@ -14,6 +14,6 @@ https://forums.gearboxsoftware.com/t/resource-hwr-functions-list-updated-02-14/1
 KarosGraveyard.chm (Share_File\resources or ModDB)
 
 # Cursor/Badge/Language Mods
-* These mods were supposed to work with people who don't have them, but it doesn't seem to work for cursor/badge mods.
+* These mods were supposed to work online with people who don't have them, but it doesn't seem to work for cursor/badge mods. Only works for language mods.
 * Quote from a developer: "Yes. I've got things working for mods that have localized text (even custom localizations not supported by the game). I've added in the ability to create a mod that is "localization only" (for creating new localization text that isn't supported by the game) that will allow you to load it in multiplayer without requiring everyone in mp to have it loaded as well.
 This, and the ability to have cursors mods and badges mods, will be in the next update for the game."
