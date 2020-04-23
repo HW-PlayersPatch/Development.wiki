@@ -1,21 +1,5 @@
 ## Methods
-* Gearbox Balance Screen
-    * This is the best solution, however its currently only available in the internal developer version of the game.
-* Start HWR twice and use LAN with MaxedStartingfleets.zip
-    * https://github.com/HW-PlayersPatch/File_Share/tree/dev/Resources
-* Complex mod's balancingmenu.lua
-    * I think this is a primitive version of the Gearbox Balance Screen, but I forget.
-* Past and Future mod's Ship Dual Gamemode
-    * Like a super primitive version of the Gearbox Balance Screen.
-* QuadS Balance Testing Maps.zip
-    * Maps for balance testing. They crash on load, not sure how to get them to work.
-* EatThePath's AutomatedTests.zip
-    * What’s going on here is that the fight is being re-run and every time one side loses that side is allocated more
-    ships for the next round. The outcomes of each fight, along with the starting counts and the duration of the fight,
-    are printed to the log after each round.
-* Mikali's HWR_PlayBalancingHWRM_v2_4_0.zip
-    * This gamerule iterates through a list of ships, comparing the performance of one ship versus the performance of another. Using this method, one can gauge to some degree of accuracy the relative combat strength of each ship versus the others.
-
+https://karosgraveyard.fandom.com/wiki/Balance_Testing
 
 ## Swarm Testing
 _Matchups_
