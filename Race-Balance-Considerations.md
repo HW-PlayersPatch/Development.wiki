@@ -3,18 +3,18 @@ Below are major/fundamental race differences to consider when balancing the race
 # HW2 Major
 * HW2 Resourcing
 * Production facilities
-* Hyperspace modules
 * Attack-able subsystems
-* 1 Subsystem build que
-* 1 Ship build que
+* Hyperspace modules
+* Non-linear frig+ tech tree
 * Armour upgrades
 * Speed upgrades
-* Squadron dock healing
+* 1 Subsystem build que
+* 1 Ship build que
 * Shipyard for cruiser production
+* Squadron dock healing
 * EMP
 * Ping
 * FCTs/command corvs
-* Non-linear frig+ tech tree
 * Hyperspace modules
 * Hyperspace inhibitors
 * Gun Platforms
@@ -32,8 +32,8 @@ Below are major/fundamental race differences to consider when balancing the race
 
 # HW1
 * HW1 Resourcing
-* 2 Ship Build Ques
 * Linear frig+ tech tree
+* 2 Ship Build Ques
 * Mothership for cruiser production
 * Hyperspace abilities
 * Gravity well inhibitor
