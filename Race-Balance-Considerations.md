@@ -3,7 +3,7 @@ Below are major/fundamental race differences to consider when balancing the race
 # HW2
 * HW2 resourcing
 * Production facilities
-* Attack-able subsystems
+* Attackable subsystems
 * Non-linear frig+ tech tree
 * Armour upgrades
 * Speed upgrades
@@ -30,11 +30,15 @@ Below are major/fundamental race differences to consider when balancing the race
 
 # HW1
 * HW1 resourcing
+* Production research
+* Non-attackable subsystems
 * Linear frig+ tech tree
-* 2 Ship Build Ques
+* No armour upgrades
+* No speed upgrades
+* 2 Ship build ques
 * Mothership for cruiser production
 * Hyperspace built-in
-* Gravity well inhibitor
+* Gravity well inhibitors
 * Gravity well ability
 * Scout speed boost
 * Repair corvettes
