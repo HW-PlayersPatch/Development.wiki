@@ -1,6 +1,6 @@
 Below are major/fundamental race differences to consider when balancing the races.
 
-# HW2 Major
+# HW2
 * HW2 Resourcing
 * Production facilities
 * Attack-able subsystems
