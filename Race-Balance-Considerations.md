@@ -4,19 +4,17 @@ Below are major/fundamental race differences to consider when balancing the race
 * HW2 Resourcing
 * Production facilities
 * Attack-able subsystems
-* Hyperspace modules
 * Non-linear frig+ tech tree
 * Armour upgrades
 * Speed upgrades
 * 1 Subsystem build que
 * 1 Ship build que
 * Shipyard for cruiser production
-* Squadron dock healing
-* EMP
-* Ping
-* FCTs/command corvs
 * Hyperspace modules
 * Hyperspace inhibitors
+* EMP
+* Squadron dock healing
+* FCTs/command corvs
 * Gun Platforms
 * Ion/Missile Platforms
 
@@ -26,23 +24,23 @@ Below are major/fundamental race differences to consider when balancing the race
 * Defense field frigates
 
 ## Vaygr
+* Class wide upgrades
 * One facility per carrier
 * 1 extra carrier supply caps
-* Class wide upgrades
 
 # HW1
 * HW1 Resourcing
 * Linear frig+ tech tree
 * 2 Ship Build Ques
 * Mothership for cruiser production
-* Hyperspace abilities
+* Hyperspace built-in
 * Gravity well inhibitor
 * Gravity well ability
-* Defenders
+* Scout speed boost
 * Repair corvettes
 * Support frigates
 * Missile destroyer
-* Scout speed boost
+* Defenders
 
 ## Kushan
 * Cloaked fighters
