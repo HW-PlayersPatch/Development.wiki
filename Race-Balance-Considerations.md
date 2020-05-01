@@ -1,9 +1,9 @@
-Below are fundamental race differences to consider when balancing the races.
+Below are major/fundamental race differences to consider when balancing the races.
 
-# HW2
+# HW2 Major
 HW2 Resourcing
 Production facilities
-Modules
+Hyperspace modules
 Attack-able subsystems
 1 Subsystem build que
 1 Ship build que
@@ -18,26 +18,33 @@ Non-linear frig+ tech tree
 Hyperspace modules
 Hyperspace inhibitors
 Gun Platforms
-Ion/Missile Platforms (maybe hw1 needs more frig unit caps to balance this...)
+Ion/Missile Platforms
 
-
-# Hiigaran
+## Hiigaran
+Research and advanced research module
+Ship specific upgrades
 Defense field frigates
+
+## Vaygr
+Class wide upgrades
 
 # HW1
 HW1 Resourcing
 2 Ship Build Ques
-Repair
 Linear frig+ tech tree
 Mothership for cruiser production
 Hyperspace abilities
 Gravity well inhibitor
 Gravity well ability
+Defenders
+Repair corvettes
+Support frigates
+Missile destroyer
+Scout speed boost
 
-
-# Kushan
+## Kushan
 Cloaked fighters
 
-
-# Taiidan
-
+## Taiidan
+Defense Fighters
+Field Frigates
