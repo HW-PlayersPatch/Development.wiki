@@ -1,7 +1,7 @@
 Below are major/fundamental race differences to consider when balancing the races.
 
 # HW2
-* HW2 Resourcing
+* HW2 resourcing
 * Production facilities
 * Attack-able subsystems
 * Non-linear frig+ tech tree
@@ -29,7 +29,7 @@ Below are major/fundamental race differences to consider when balancing the race
 * 1 extra carrier supply caps
 
 # HW1
-* HW1 Resourcing
+* HW1 resourcing
 * Linear frig+ tech tree
 * 2 Ship Build Ques
 * Mothership for cruiser production
