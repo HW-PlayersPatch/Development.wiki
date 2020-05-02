@@ -1,4 +1,4 @@
-# HWR v2.1 HW1 Research Tree
+## HWR v2.1 HW1 Research Tree
 ```
 _No Research_
 scout
