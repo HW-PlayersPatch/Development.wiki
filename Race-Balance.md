@@ -4,7 +4,7 @@ Below are major/fundamental race differences to consider when balancing the race
 * HW2 resourcing
 * Production facilities
 * Attackable subsystems
-* Non-linear frig+ tech tree
+* Branched frig+ tech tree
 * Armour upgrades
 * Speed upgrades
 * 1 Subsystem build que
