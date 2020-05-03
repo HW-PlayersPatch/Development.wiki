@@ -30,7 +30,7 @@ Capital Ship Drive: Support Frigate
 	Capital Ship Chassis: Assault Frigate
 		Ion Cannons: Ion Cannon Frigate
 		Drone Technology: Drone Frigate
-		Field: Field Frigate
+		Defense Field: Field Frigate
 		Super-Capital Ship Drive: Carrier
 			Guided Missiles: Missile Destroyer
 			Super-Heavy Chassis: Destroyer (requires Ion Cannons too)
