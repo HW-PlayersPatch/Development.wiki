@@ -1,60 +1,38 @@
 ## HWR v2.1 HW1 Research Tree
 ```
 _No Research_
-scout
-repair corv
-coll
-controller
-probe
+Scout
+Repair Corvette
+Resource Collector
+Resource Controller
+Research Ship
+Probe
 
 _Tree_
-prox
-	unit
-	sens
-		unit
+Proximity Sensor: Proximity Sensor
+	Sensors Array: Sensors Array
 
-fighter drive
-	chasis
-		int unit
-		bomb unit
-		cloak
-			unit
-		defense fighter
-			unit
-	defender
-		unit
+Fighter Drive: No unit
+	Fighter Chassis: Interceptor and Attack Bomber (Requires Plasma Bomb Launcher in 2.3)
+		Cloaked Fighter: Cloaked Fighter
+		Defense Fighter: Defense Fighter
+	Defender Sub-Systems: Defender unit
 		
-corv Drive
-	light unit
-	chasiss
-		salvage unit
-		heavy
-			unit
-		multi
-			unit
-		mine	
-			unit
+Corvette Drive: Light Corvette
+	Corvette Chassis: Salvage Corvette
+		Heavy Corvette Upgrade: Heavy Corvette
+		Fast-Tracking Turrets: Multi-Gun Corvette
+		Minelaying Tech: Minelayer Corvette
 			
-cap drive
-	support unit
-	gw gen
-		unit
-	cloak gen
-		unit
-	chasis
-		ass unit
-		ion
-			unit
-		drone
-			unit
-		field
-			unit
-		super drive
-			carrier unit
-			missiles
-				unit
-			super chassis
-				dest unit
-				heavy guns
-					hc unit
+Capital Ship Drive: Support Frigate
+	Gravity Generator: Gravwell Generator
+	Cloak Generator: Cloak Generator
+	Capital Ship Chassis: Assault Frigate
+		Ion Cannons: Ion Cannon Frigate
+		Drone Technology: Drone Frigate
+		Field: Field Frigate
+		Super-Capital Ship Drive: Carrier
+			Guided Missiles: Missile Destroyer
+			Super-Heavy Chassis: Destroyer (requires Ion Cannons too)
+				Heavy Guns: Heavy Cruiser
 ```
