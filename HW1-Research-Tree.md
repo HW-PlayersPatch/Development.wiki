@@ -1,14 +1,7 @@
 ## HWR v2.1 HW1 Research Tree
 ```
-_No Research_
-Scout
-Repair Corvette
-Resource Collector
-Resource Controller
-Research Ship
-Probe
+No Research: Scout, Repair Corvette, Resource Collector, Resource Controller, Research Ship, Probe
 
-_Tree_
 Proximity Sensor: Proximity Sensor
 	Sensors Array: Sensors Array
 
