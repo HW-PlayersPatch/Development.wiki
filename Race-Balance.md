@@ -11,6 +11,7 @@ Below are major/fundamental race differences to consider when balancing the race
 * 1 Subsystem build que
 * 1 Ship build que
 * Shipyard for cruiser production
+* Double pump carriers and destroyers
 * Hyperspace modules
 * Hyperspace inhibitors
 * EMP
@@ -39,6 +40,7 @@ Below are major/fundamental race differences to consider when balancing the race
 * No speed upgrades
 * 2 Ship build ques
 * Mothership for cruiser production
+* Can't double pump carriers and destroyers
 * Hyperspace built-in
 * Gravity well inhibitors
 * Gravity well ability
