@@ -5,10 +5,10 @@ Homeworld 2 : [BugsReference](BugsReference)
 **HW2 Bugs, Issues, and Workarounds**
  **Game Exploits**
 
-```
-function test() {
-  console.log("notice the blank line before this function?");
-}
+```lua
+require 'redcarpet'
+markdown = Redcarpet.new("Hello World!")
+puts markdown.to_html
 ```
 
 -   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=26920)![http://forums.relicnews.com/showthread.php?t=26920](http://wiki.hw2.info/images/url.png).
