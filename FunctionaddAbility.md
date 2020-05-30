@@ -402,14 +402,14 @@ No additional arguments.
 
     - **addAbility(\<rShip\>, "HyperspaceInhibitorAbility", \<bIsActive\>, \<bInhibitorRadius\>)**
 
-**Example**
+    - **Example**
 
-`addAbility(NewShipType, "HyperspaceInhibitorAbility", 0, 12000)`
+         - `addAbility(NewShipType, "HyperspaceInhibitorAbility", 0, 12000)`
 
-**Arguments**
+    - **Arguments**
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
- **\<bInhibitorRadius\>**: the radius within which other ships are affected by the ability.
+         - **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
+         -  **\<bInhibitorRadius\>**: the radius within which other ships are affected by the ability.
 
  **Related Pages:**
 
