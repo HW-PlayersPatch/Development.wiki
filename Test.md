@@ -11,7 +11,7 @@ puts markdown.to_html
 **HW2 Bugs, Issues, and Workarounds**
  **Game Exploits**
 
--   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=26920)![http://forums.relicnews.com/showthread.php?t=26920].
+-   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=26920)![http://forums.relicnews.com/showthread.php?t=26920](https://static.wikia.nocookie.net/homeworld_balcora/images/6/64/Favicon.ico/revision/latest?cb=20200411213019)
 
  **Data Modding Related Issues**
 
