@@ -29,7 +29,7 @@ Most abilities can either start out active or inactive. If inactive, the ability
   
 
 - **MoveCommand**
-
+    - **MoveCommand**
   
         - **addAbility(\<rShip\>, "MoveCommand", \<bIsActive\>, \<bOneShot\>)**
 
