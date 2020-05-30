@@ -1,7 +1,3 @@
-**\<rShipTable\>:** this will generally be a reference **NewShipType**.  
-**<rShipTable>:** this will generally be a reference **NewShipType**.  
-
-
 Homeworld 2 : [FunctionaddAbility](FunctionaddAbility)
 
 **[Function Reference](FunctionReference)** :: [Scope Reference](ScopeReference) :: [Variable Reference](VariableReference)
