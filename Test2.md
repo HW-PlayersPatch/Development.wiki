@@ -1,9 +1,11 @@
-![Tux, the Linux mascot](/assets/images/tux.png)
-![Tux, the Linux mascot]
-![Tux, the Linux mascot
-Tux, the Linux mascot
-[Tux, the Linux mascot](D)
-![Tux, the Linux mascot](X)
+[Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](dxexlxextxe)
+[Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)[http://wikka.jsnx.com/](dxexlxextxe)
+[Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)[http://wikka.jsnx.com/]
+[Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)http://wikka.jsnx.com/
+[Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/]
+[Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](X)
+[Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](dxexlxextxe)
+[Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](dxexlxextxe)
 
 Homeworld 2 : [FunctionaddAbility](FunctionaddAbility.html)
 
