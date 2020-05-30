@@ -2,16 +2,14 @@ Homeworld 2 : [BugsReference](BugsReference)
 
 **[Function Reference](FunctionReference)** :: [Scope Reference](ScopeReference) :: [Variable Reference](VariableReference)
 
-**HW2 Bugs, Issues, and Workarounds**
- **Game Exploits**
-
 ```lua
 require 'redcarpet'
 markdown = Redcarpet.new("Hello World!")
 puts markdown.to_html
 ```
 
-test2
+**HW2 Bugs, Issues, and Workarounds**
+ **Game Exploits**
 
 -   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=26920)![http://forums.relicnews.com/showthread.php?t=26920](http://wiki.hw2.info/images/url.png).
 
