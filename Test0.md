@@ -16,17 +16,19 @@ Homeworld 2 : [FunctionaddAbility](FunctionaddAbility.html)
 
 <div class="page" ondblclick="document.location=&#39;http://wiki.hw2.info/FunctionaddAbility/edit&#39;;">
 
-**addAbility(\<rShipTable\>, \<sAbilityName\>, ...see Abilities...)**
-**Description**
+**addAbility(\<rShipTable\>, \<sAbilityName\>, ...see Abilities...)**  
+  
+**Description**  
 
 <div class="indent">
 
-Adds an ability to the ship, such as the ability to attack, cloak, or turn on a defense field. Found in ".ship" files.
+Adds an ability to the ship, such as the ability to attack, cloak, or turn on a defense field. Found in ".ship" files.  
 Most abilities can either start out active or inactive. If inactive, the ability can be activated by researching an upgrade or building a subsystem (or by another ship using the [addShipAbility](FunctionAddShipAbility.html) function).
 
 </div>
 
-**Example**
+  
+**Example**  
 
 <div class="indent">
 
@@ -34,21 +36,30 @@ Depends on the ability. See below...
 
 </div>
 
-**Arguments**
+  
+**Arguments**  
 
 <div class="indent">
 
-**\<rShipTable\>:** this will generally be a reference **NewShipType**.
-**\<sAbilityName\>:** the name of the ability.
+**\<rShipTable\>:** this will generally be a reference **NewShipType**.  
+**\<sAbilityName\>:** the name of the ability.  
 **... :** Depends on the ability. See below...
 
 </div>
 
+  
+
 -----
+
+  
 
 ### Abilities
 
+  
+
   - **MoveCommand**
+
+  
 
 <div class="indent">
 
@@ -60,6 +71,8 @@ Depends on the ability. See below...
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -69,6 +82,8 @@ Depends on the ability. See below...
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -84,15 +99,17 @@ Depends on the ability. See below...
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bOneShot\>**: can the ship move only a total of one times (e.g., platforms)? (0 = no, 1 = yes)
 
 </div>
@@ -101,7 +118,12 @@ Depends on the ability. See below...
 
 </div>
 
+  
+  
+
   - **CanDock**
+
+  
 
 <div class="indent">
 
@@ -113,6 +135,8 @@ Depends on the ability. See below...
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -122,6 +146,8 @@ Depends on the ability. See below...
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -137,15 +163,17 @@ Depends on the ability. See below...
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bByPlayer\>**: can the player issue this command (otherwise, it can only be triggered via scripting)? (0 = no, 1 = yes)
 
 </div>
@@ -154,7 +182,12 @@ Depends on the ability. See below...
 
 </div>
 
+  
+  
+
   - **CanLaunch**
+
+  
 
 <div class="indent">
 
@@ -166,6 +199,8 @@ Depends on the ability. See below...
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -175,6 +210,8 @@ Depends on the ability. See below...
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -190,11 +227,13 @@ Depends on the ability. See below...
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
@@ -206,7 +245,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **ShipHold**
+
+  
 
 <div class="indent">
 
@@ -218,6 +262,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -227,6 +273,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -242,20 +290,22 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active) <span class="notes">Note: this determines whether ships can dock and collectors come to this ship for resource dropoff. Also required for autolaunch.</span>
-**\<fDropoffRate\>**: the number of RUs that can be unloaded here per second. <span class="notes">Note: for Hgn\_carrier/Vgr\_resourcecollector, 40 -\> 5 s, 4 -\> 50 s.</span>
-**\<iShipholdSize\>**: the total number of ships that can dock within the shiphold.
-**\<sEffectName\>**: the name of the effect to use for the rally point.
-**\<sDockFamilies\>**: a comma-separated list of dock families that may stay in the shiphold when docked.
-**\<fRepairRate\>**: the number of HP repaired per second (or per turn. dunno).
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active) <span class="notes">Note: this determines whether ships can dock and collectors come to this ship for resource dropoff. Also required for autolaunch.</span>  
+**\<fDropoffRate\>**: the number of RUs that can be unloaded here per second. <span class="notes">Note: for Hgn\_carrier/Vgr\_resourcecollector, 40 -\> 5 s, 4 -\> 50 s.</span>  
+**\<iShipholdSize\>**: the total number of ships that can dock within the shiphold.  
+**\<sEffectName\>**: the name of the effect to use for the rally point.  
+**\<sDockFamilies\>**: a comma-separated list of dock families that may stay in the shiphold when docked.  
+**\<fRepairRate\>**: the number of HP repaired per second (or per turn. dunno).  
 **\<tRepairException1\>** thru **\<tRepairException4\>**: exceptions that override \<fRepairRate\> for the specified dock family.
 
 </div>
@@ -264,7 +314,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **ParadeCommand**
+
+  
 
 <div class="indent">
 
@@ -276,6 +331,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -285,6 +342,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -300,11 +359,13 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
@@ -316,7 +377,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **WaypointMove**
+
+  
 
 <div class="indent">
 
@@ -328,6 +394,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -337,6 +405,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -352,11 +422,13 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
@@ -368,7 +440,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **CaptureCommand**
+
+  
 
 <div class="indent">
 
@@ -380,6 +457,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -389,6 +468,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -404,15 +485,17 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<fLatchOffset\>**: offset from target's latch point.
 
 </div>
@@ -421,7 +504,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **SalvageCommand**
+
+  
 
 <div class="indent">
 
@@ -433,6 +521,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -442,6 +532,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -457,11 +549,13 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
@@ -473,7 +567,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **HyperspaceCommand**
+
+  
 
 <div class="indent">
 
@@ -485,6 +584,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -494,6 +595,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -509,19 +612,21 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
-**\<fCostFactor\>**: multiplier for the cost of hyperspace.
-**\<fCostMin\>**: minimum RU cost of hyperspacing.
-**\<fCostMax\>**: maximum RU cost of hyperspacing.
-**\<fRecoveryTime\>**: hyperspace recovery time. <span class="notes">Note: this is kind of vague. -Mikail - this denotes time it takes till the ship responds to orders after arrival - Daton</span>
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fCostFactor\>**: multiplier for the cost of hyperspace.  
+**\<fCostMin\>**: minimum RU cost of hyperspacing.  
+**\<fCostMax\>**: maximum RU cost of hyperspacing.  
+**\<fRecoveryTime\>**: hyperspace recovery time. <span class="notes">Note: this is kind of vague. -Mikail - this denotes time it takes till the ship responds to orders after arrival - Daton</span>  
 **\<fTransitTime\>** hyperspace transit time. <span class="notes">Note: this is kind of vague. -Mikail - this denotes time it takes for the ship to arrive at the destination once it starts moving - Daton</span>
 
 </div>
@@ -530,37 +635,45 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **CanAttack**
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**addAbility("NewShipType", "CanAttack", \<bIsActive\>, \<iNumberOfShips\>, \<bKamikaze\>, \<bInterpolate\>, \<fSplitDelay\>, \<fDistanceMultiplier\>, \<sAttackFamilies\>, \<sAttackStyle\>, \<tStyleException1\>, ..., \<tStyleExceptionN\>)**
-**Example**
+<div class="indent">
+
+**addAbility("NewShipType", "CanAttack", \<bIsActive\>, \<iNumberOfShips\>, \<bKamikaze\>, \<bInterpolate\>, \<fSplitDelay\>, \<fDistanceMultiplier\>, \<sAttackFamilies\>, \<sAttackStyle\>, \<tStyleException1\>, ..., \<tStyleExceptionN\>)**  
+  
+**Example**  
 
 <div class="indent">
 
-`addAbility(NewShipType, "CanAttack", 1, 1, 0, 0, 0.35, 1.5, "Fighter, Corvette, Frigate, Utility, SmallCapitalShip, BigCapitalShip", "Frontal", {Fighter = "MoveToTargetAndShoot"}, {Corvette = "MoveToTargetAndShoot"}, {Munition = "MoveToTargetAndShoot"}, {SubSystem = "FrontalVsSubSystem"})`
+`addAbility(NewShipType, "CanAttack", 1, 1, 0, 0, 0.35, 1.5, "Fighter, Corvette, Frigate, Utility, SmallCapitalShip, BigCapitalShip", "Frontal", {Fighter = "MoveToTargetAndShoot"}, {Corvette = "MoveToTargetAndShoot"}, {Munition = "MoveToTargetAndShoot"}, {SubSystem = "FrontalVsSubSystem"})`  
 
 </div>
 
 </div>
 
-<div class="indent">
-
-**Arguments**
+  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
-**\<iNumberOfShips\>**: the number of ships in micro formations that ships form in combat (a value of 2 would cause the fighters to break in pairs).
-**\<bKamikaze\>**: can the ship use kamikaze tactics? <span class="notes">Note: evillejedi's hotkey functions enable the player to use this in game, see [this thread](http://forums.relicnews.com/showthread.php?t=61049)![http://forums.relicnews.com/showthread.php?t=61049](http://wiki.hw2.info/images/url.png).</span>
-**\<bInterpolate\>**: can the ship interpolate targets?
-**\<fSplitDelay\>**: the delay between formation splitting (in seconds).
-**\<fDistanceMultiplier\>**: the distance multiplier from target before attack styles get control.
-**\<sAttackFamilies\>**: a comma-separated list of attack families, in order of highest to lowest attack priority.
-**\<sAttackStyle\>**: the default method (style) that the ship will use to engage all targets.
+**Arguments**  
+
+<div class="indent">
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<iNumberOfShips\>**: the number of ships in micro formations that ships form in combat (a value of 2 would cause the fighters to break in pairs).  
+**\<bKamikaze\>**: can the ship use kamikaze tactics? <span class="notes">Note: evillejedi's hotkey functions enable the player to use this in game, see [this thread](http://forums.relicnews.com/showthread.php?t=61049)![http://forums.relicnews.com/showthread.php?t=61049](http://wiki.hw2.info/images/url.png).</span>  
+**\<bInterpolate\>**: can the ship interpolate targets?  
+**\<fSplitDelay\>**: the delay between formation splitting (in seconds).  
+**\<fDistanceMultiplier\>**: the distance multiplier from target before attack styles get control.  
+**\<sAttackFamilies\>**: a comma-separated list of attack families, in order of highest to lowest attack priority.  
+**\<sAttackStyle\>**: the default method (style) that the ship will use to engage all targets.  
 **\<StyleException1\>** thru **\<tStyleExceptionN\>**: exceptions that override \<sDefaultAttack\> for the specified family.
 
 </div>
@@ -569,7 +682,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **GuardCommand**
+
+  
 
 <div class="indent">
 
@@ -581,6 +699,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -590,6 +710,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -605,16 +727,18 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
-**\<fGuardRadius\>**: the radius from the guarded ship within which an enemy ship fall for the guarding ship to pursue it.
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fGuardRadius\>**: the radius from the guarded ship within which an enemy ship fall for the guarding ship to pursue it.  
 **\<fGuardDistance\>**: the distance from the guarded ship that the guarding ship will hover.
 
 </div>
@@ -623,7 +747,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **Harvest**
+
+  
 
 <div class="indent">
 
@@ -635,11 +764,13 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Example**
+<div class="indent">
+
+**Example**  
 
 <div class="indent">
 
@@ -651,17 +782,19 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
-**\<fCapacity\>**: the ship can carry this many RUs before having to go unload.
-**\<fHarvestRate\>**: the collector can harvest this many RUs per second.
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fCapacity\>**: the ship can carry this many RUs before having to go unload.  
+**\<fHarvestRate\>**: the collector can harvest this many RUs per second.  
 **\<fHarvestRadius\>**: the distance from the resource object that the ship will hover while harvesting.
 
 </div>
@@ -670,7 +803,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **CanBuildShips**
+
+  
 
 <div class="indent">
 
@@ -682,6 +820,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -691,6 +831,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -706,16 +848,18 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
-**\<sBuildFamilies\>**: a comma-separated list of build families that the ship can build.
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<sBuildFamilies\>**: a comma-separated list of build families that the ship can build.  
 **\<sDisplayFamilies\>**: a comma-separated list of display families that the ship can build.
 
 </div>
@@ -724,29 +868,36 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **FormHyperspaceGateCommand**
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**addAbility(\<rShip\>, "FormHyperspaceGateCommand", \<bIsActive\>, \<fEnterRadius\>, \<fExitRadius\>, \<fCostToLink\>, \<fCostToJump\>)**
-**Example**
+<div class="indent">
+
+**addAbility(\<rShip\>, "FormHyperspaceGateCommand", \<bIsActive\>, \<fEnterRadius\>, \<fExitRadius\>, \<fCostToLink\>, \<fCostToJump\>)**  
+  
+**Example**  
 
 <div class="indent">
 
-`addAbility(NewShipType, "FormHyperspaceGateCommand", 1, 1000, 500, 1000, 0)`
+`addAbility(NewShipType, "FormHyperspaceGateCommand", 1, 1000, 500, 1000, 0)`  
 
 </div>
 
-**Arguments**
+  
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
-**\<fEnterRadius\>**: the radius from the gate that ships will enter.
-**\<fExitRadius\>**: the radius from the gate that ships will exit.
-**\<fCostToLink\>**: the cost to link two gates.
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fEnterRadius\>**: the radius from the gate that ships will enter.  
+**\<fExitRadius\>**: the radius from the gate that ships will exit.  
+**\<fCostToLink\>**: the cost to link two gates.  
 **\<fCostToJump\>**: the cost to jump, per squadron.
 
 </div>
@@ -755,28 +906,35 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **HyperspaceViaGateCommand**
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**addAbility(\<rShip\>, "FormHyperspaceGateCommand", \<bIsActive\>, \<fTransitTime\>, \<fCostMultiplier\>, \<fDamageMultiplier\>)**
-**Example**
+<div class="indent">
+
+**addAbility(\<rShip\>, "FormHyperspaceGateCommand", \<bIsActive\>, \<fTransitTime\>, \<fCostMultiplier\>, \<fDamageMultiplier\>)**  
+  
+**Example**  
 
 <div class="indent">
 
-`addAbility(NewShipType, "HyperspaceViaGateCommand", 1, 3, 1, 0.3)`
+`addAbility(NewShipType, "HyperspaceViaGateCommand", 1, 3, 1, 0.3)`  
 
 </div>
 
-**Arguments**
+  
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
-**\<fTransitTime\>**: hyperspace transit time.
-**\<fCostMultiplier\>**: multiplier for the cost of using a gate. Multiply this by the gate's cost to work out how much using a gate costs.
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fTransitTime\>**: hyperspace transit time.  
+**\<fCostMultiplier\>**: multiplier for the cost of using a gate. Multiply this by the gate's cost to work out how much using a gate costs.  
 **\<fDamageMultiplier\>**: damage due to gate destruction. Multiply this by the max health to ge the damage taken if we are in hyperspace and the gate blows up.
 
 </div>
@@ -785,7 +943,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **CanBeCaptured**
+
+  
 
 <div class="indent">
 
@@ -797,6 +960,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -806,6 +971,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -821,15 +988,17 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
-**\<fCaptureTime\>**: the amount of time it takes for the ship to be captured.
+**\<fCaptureTime\>**: the amount of time it takes for the ship to be captured.  
 **\<fSlowFactor\>**: the ship is slowed by this factor when being captured.
 
 </div>
@@ -838,7 +1007,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **CanBeSalvaged**
+
+  
 
 <div class="indent">
 
@@ -850,6 +1024,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -859,6 +1035,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -874,11 +1052,13 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
@@ -890,7 +1070,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **SensorPing**
+
+  
 
 <div class="indent">
 
@@ -902,6 +1087,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -911,6 +1098,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -926,17 +1115,19 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
-**\<bInfinitePing\>**: Set this to true if sensor-ping extends the ship's primary sensor range to infinity. Set this to false if the primary sensor range is only extended to the secondary sensor range.
-**\<fPingDuration\>**: the amount of time the ping lasts (in seconds).
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<bInfinitePing\>**: Set this to true if sensor-ping extends the ship's primary sensor range to infinity. Set this to false if the primary sensor range is only extended to the secondary sensor range.  
+**\<fPingDuration\>**: the amount of time the ping lasts (in seconds).  
 **\<fDetectionStrength\>**: the anti-cloak detection strength.
 
 </div>
@@ -945,7 +1136,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **CanBeRepaired**
+
+  
 
 <div class="indent">
 
@@ -957,6 +1153,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -966,6 +1164,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -981,11 +1181,13 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
@@ -997,7 +1199,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **RepairCommand**
+
+  
 
 <div class="indent">
 
@@ -1009,6 +1216,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -1018,6 +1227,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -1033,17 +1244,19 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
-**\<fHoverDistance\>**: the ship will remain this far from the target when not repairing.
-**\<fRepairRate\>**: number of HP restored per turn (1 turn = 0.1 seconds).
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fHoverDistance\>**: the ship will remain this far from the target when not repairing.  
+**\<fRepairRate\>**: number of HP restored per turn (1 turn = 0.1 seconds).  
 **\<tRepairException1\>** thru **\<tRepairExceptionN\>**: overrides \<fRepairRate\> for the named dock family.
 
 </div>
@@ -1052,7 +1265,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **CloakAbility**
+
+  
 
 <div class="indent">
 
@@ -1064,29 +1282,32 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Example**
+<div class="indent">
+
+**Example**  
 
 <div class="indent">
 
-`addAbility(NewShipType, "CloakAbility", 1, 2, 2000, 0, 1, 100, 0.6, 200)`
+`addAbility(NewShipType, "CloakAbility", 1, 2, 2000, 0, 1, 100, 0.6, 200)`  
 
 </div>
 
-**Arguments**
+  
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
-**\<iCloakNumber\>**: value of cloaking. <span class="notes">note: this is kind of vague. -Mikail</span> <span class="notes">In tuning.xls, they say it is assessed against the enemy sensor detection strength to determine if the ship is detected -SunTzu</span>
-**\<fCloakRadius\>**: the radius within which other ships will also be cloaked.
-**\<fEnergyCutoff\>**: if the remaining energy is this much or lower, the ship will decloak.
-**\<fEnergyUsage\>**: amount of energy used per second while cloaked.
-**\<fEnergyCost\>**: amount of energy used to initiate cloak.
-**\<fEnergyRegen\>**: amount of energy recharged per second.
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<iCloakNumber\>**: value of cloaking. <span class="notes">note: this is kind of vague. -Mikail</span> <span class="notes">In tuning.xls, they say it is assessed against the enemy sensor detection strength to determine if the ship is detected -SunTzu</span>  
+**\<fCloakRadius\>**: the radius within which other ships will also be cloaked.  
+**\<fEnergyCutoff\>**: if the remaining energy is this much or lower, the ship will decloak.  
+**\<fEnergyUsage\>**: amount of energy used per second while cloaked.  
+**\<fEnergyCost\>**: amount of energy used to initiate cloak.  
+**\<fEnergyRegen\>**: amount of energy recharged per second.  
 **\<fEnergyMinimum\>**: minimum amount of energy required for the ship to cloak.
 
 </div>
@@ -1095,7 +1316,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **SpecialAttack**
+
+  
 
 <div class="indent">
 
@@ -1107,23 +1333,26 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Example**
+<div class="indent">
+
+**Example**  
 
 <div class="indent">
 
-`addAbility(NewShipType, "SpecialAttack", 0, "EMP")`
+`addAbility(NewShipType, "SpecialAttack", 0, "EMP")`  
 
 </div>
 
-**Arguments**
+  
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<sAttackName\>**: the name of the special attack.
 
 </div>
@@ -1132,7 +1361,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **RetireAbility**
+
+  
 
 <div class="indent">
 
@@ -1144,6 +1378,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -1153,6 +1389,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -1168,15 +1406,17 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bDisabledByRace\>**: is the ability disabled when in the possession of a player of another race? (0 = no, 1 = yes)
 
 </div>
@@ -1185,7 +1425,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **MinelayerAbility**
+
+  
 
 <div class="indent">
 
@@ -1197,6 +1442,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -1206,6 +1453,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -1221,16 +1470,18 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
-**\<bTimeToLay\>**: the amount of time required to lay a mine (in seconds).
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<bTimeToLay\>**: the amount of time required to lay a mine (in seconds).  
 `  ` <span class="notes">Note: this ability must be enable if you want the ship able to shoot attackable missile</span>
 
 </div>
@@ -1239,7 +1490,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **DefenseFieldAbility**
+
+  
 
 <div class="indent">
 
@@ -1251,30 +1507,33 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Example**
+<div class="indent">
+
+**Example**  
 
 <div class="indent">
 
-`addAbility(NewShipType, "DefenseFieldAbility", 1, 0, 1200, 200, 200, 1, 0.6, 0, "defensefield_sphere_spray")`
+`addAbility(NewShipType, "DefenseFieldAbility", 1, 0, 1200, 200, 200, 1, 0.6, 0, "defensefield_sphere_spray")`  
 
 </div>
 
-**Arguments**
+  
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
-**\<bIsEngaged\>**: is the defense field turned on by default? (0 = field begins off, 1 = field begins on)
-**\<fFieldRadius\>**: the radius within which other ships will be defended.
-**\<fEnergyUsage\>**: amount of energy.
-**\<fEnergyCutoff\>**: if the remaining energy is \<=\[maximum - this\] , you can disengage manually the ability.
-**\<fEnergyCost\>**: amount of energy used per second (if set to 1, it uses 10 per second).
-**\<fEnergyRegen\>**: amount of energy recharged per second when ability is off.(if set to 1 it recharges 10 per second)
-**\<fEnergyMinimum\>**: if the remaining energy is \>=\[maximum - this\] , you can engage the ability.
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<bIsEngaged\>**: is the defense field turned on by default? (0 = field begins off, 1 = field begins on)  
+**\<fFieldRadius\>**: the radius within which other ships will be defended.  
+**\<fEnergyUsage\>**: amount of energy.  
+**\<fEnergyCutoff\>**: if the remaining energy is \<=\[maximum - this\] , you can disengage manually the ability.  
+**\<fEnergyCost\>**: amount of energy used per second (if set to 1, it uses 10 per second).  
+**\<fEnergyRegen\>**: amount of energy recharged per second when ability is off.(if set to 1 it recharges 10 per second)  
+**\<fEnergyMinimum\>**: if the remaining energy is \>=\[maximum - this\] , you can engage the ability.  
 **\<sEffectName\>**: the name of the effect that determines the appearance of the field.
 
 </div>
@@ -1283,7 +1542,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **DefenseFieldShieldAbility**
+
+  
 
 <div class="indent">
 
@@ -1295,25 +1559,28 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Example**
+<div class="indent">
+
+**Example**  
 
 <div class="indent">
 
-`addAbility(NewShipType, "DefenseFieldShieldAbility", 0, 1200, 0, 0)`
+`addAbility(NewShipType, "DefenseFieldShieldAbility", 0, 1200, 0, 0)`  
 
 </div>
 
-**Arguments**
+  
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
-**\<fShieldRadius\>**: the radius within which other ships are protected (should be the same as the \<fFieldRadius\> of the defense field ability.
-**\<fDustCloudMultiplier\>**: the amount of damage the ship receives fron dust clouds is factored by this amount.
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fShieldRadius\>**: the radius within which other ships are protected (should be the same as the \<fFieldRadius\> of the defense field ability.  
+**\<fDustCloudMultiplier\>**: the amount of damage the ship receives fron dust clouds is factored by this amount.  
 **\<fNebulaMultiplier\>**: the amount of damage the ship receives from nebulae is factored by this amount.
 
 </div>
@@ -1322,7 +1589,12 @@ No additional arguments.
 
 </div>
 
+  
+  
+
   - **HyperspaceInhibitorAbility**
+
+  
 
 <div class="indent">
 
@@ -1334,6 +1606,8 @@ No additional arguments.
 
 </div>
 
+  
+
 <div class="indent">
 
 <div class="indent">
@@ -1343,6 +1617,8 @@ No additional arguments.
 </div>
 
 </div>
+
+  
 
 <div class="indent">
 
@@ -1358,15 +1634,17 @@ No additional arguments.
 
 </div>
 
-<div class="indent">
+  
 
 <div class="indent">
 
-**Arguments**
+<div class="indent">
+
+**Arguments**  
 
 <div class="indent">
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bInhibitorRadius\>**: the radius within which other ships are affected by the ability.
 
 </div>
@@ -1375,7 +1653,9 @@ No additional arguments.
 
 </div>
 
-**Related Pages:**
+  
+  
+**Related Pages:**  
 
 [addShipAbility()](FunctionAddShipAbility.html)
 
@@ -1393,10 +1673,10 @@ No additional arguments.
 
 <div class="comment">
 
-<span id="comment_6"></span>Added function description.
-Added [CanAttack](http://wiki.hw2.info/CanAttack/edit "Create this page") example.
-Improved or added descriptions to almost all arguments for [CanAttack](http://wiki.hw2.info/CanAttack/edit "Create this page"), [CloakAbility](http://wiki.hw2.info/CloakAbility/edit "Create this page"), [DefenseFieldAbility](DefenseFieldAbility.html), and [DefenseFieldShieldAbility](http://wiki.hw2.info/DefenseFieldShieldAbility/edit "Create this page").
-Fixed double-double quote typo with ability names.
+<span id="comment_6"></span>Added function description.  
+Added [CanAttack](http://wiki.hw2.info/CanAttack/edit "Create this page") example.  
+Improved or added descriptions to almost all arguments for [CanAttack](http://wiki.hw2.info/CanAttack/edit "Create this page"), [CloakAbility](http://wiki.hw2.info/CloakAbility/edit "Create this page"), [DefenseFieldAbility](DefenseFieldAbility.html), and [DefenseFieldShieldAbility](http://wiki.hw2.info/DefenseFieldShieldAbility/edit "Create this page").  
+Fixed double-double quote typo with ability names.  
 Fixed [CloakAbility](http://wiki.hw2.info/CloakAbility/edit "Create this page") example.
 
 <div class="commentinfo">
@@ -1445,15 +1725,15 @@ Fixed [CloakAbility](http://wiki.hw2.info/CloakAbility/edit "Create this page") 
 
 <div class="comment">
 
-<span id="comment_253"></span>Can't change the [DefenseFieldAbility](DefenseFieldAbility.html). There are errors in it. Here are the correct arguments:
-1\. Ability Enabled By Default (Boolean)
-2\. Field On By Default (Boolean)
-3\. Radius to Defend Other Ships
-4\. Energy Reserve (Energy available in storage)
-5\. Min Energy Before Enabled (Minimum amount of energy needed before the ship can turn on the field.)
-6\. Energy Consumption Rate (Amount of energy used per unit time to maintain the field.)
-7\. Recharge Rate (Amount of energy recharged per unit time.)
-8\. Unknown
+<span id="comment_253"></span>Can't change the [DefenseFieldAbility](DefenseFieldAbility.html). There are errors in it. Here are the correct arguments:  
+1\. Ability Enabled By Default (Boolean)  
+2\. Field On By Default (Boolean)  
+3\. Radius to Defend Other Ships  
+4\. Energy Reserve (Energy available in storage)  
+5\. Min Energy Before Enabled (Minimum amount of energy needed before the ship can turn on the field.)  
+6\. Energy Consumption Rate (Amount of energy used per unit time to maintain the field.)  
+7\. Recharge Rate (Amount of energy recharged per unit time.)  
+8\. Unknown  
 9\. Effect File Name (Determines the appearance of the field based.)
 
 <div class="commentinfo">
