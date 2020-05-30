@@ -30,17 +30,17 @@ Most abilities can either start out active or inactive. If inactive, the ability
 
 - **MoveCommand**
 
+  
+        - **addAbility(\<rShip\>, "MoveCommand", \<bIsActive\>, \<bOneShot\>)**
 
-    - **addAbility(\<rShip\>, "MoveCommand", \<bIsActive\>, \<bOneShot\>)**
+  
+        - **Example**
 
+  
+            - `addAbility(NewShipType, "MoveCommand", 1, 0)`
 
-    - **Example**
-
-
-        - `addAbility(NewShipType, "MoveCommand", 1, 0)`
-
-
-    - **Arguments**  
+  
+        - **Arguments**  
     - **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bOneShot\>**: can the ship move only a total of one times (e.g., platforms)? (0 = no, 1 = yes)
 
@@ -568,21 +568,21 @@ Most abilities can either start out active or inactive. If inactive, the ability
 
 [Function Reference](FunctionReference)
 
-<span id="comments"> </span>Comments \[[Hide comments/form](http://wiki.hw2.info/FunctionaddAbility?show_comments=0)\]
+<span id="comments"> </span>Comments \[[Hide comments/form](FunctionaddAbility?show_comments=0)\]
 
 <span id="comment_6"></span>Added function description.  
-Added <a href="http://wiki.hw2.info/CanAttack/edit" class="missingpage" title="Create this page">CanAttack</a> example.  
-Improved or added descriptions to almost all arguments for <a href="http://wiki.hw2.info/CanAttack/edit" class="missingpage" title="Create this page">CanAttack</a>, <a href="http://wiki.hw2.info/CloakAbility/edit" class="missingpage" title="Create this page">CloakAbility</a>, [DefenseFieldAbility](DefenseFieldAbility), and <a href="http://wiki.hw2.info/DefenseFieldShieldAbility/edit" class="missingpage" title="Create this page">DefenseFieldShieldAbility</a>.  
+Added <a href="CanAttack">CanAttack</a> example.  
+Improved or added descriptions to almost all arguments for <a href="CanAttack">CanAttack</a>, <a href="CloakAbility">CloakAbility</a>, [DefenseFieldAbility](DefenseFieldAbility), and <a href="DefenseFieldShieldAbility">DefenseFieldShieldAbility</a>.  
 Fixed double-double quote typo with ability names.  
-Fixed <a href="http://wiki.hw2.info/CloakAbility/edit" class="missingpage" title="Create this page">CloakAbility</a> example.
+Fixed <a href="CloakAbility">CloakAbility</a> example.
 
 -- [RangerHW](RangerHW) (2003-10-08 11:18:59)
 
-<span id="comment_15"></span>Fixed 3rd argument for <a href="http://wiki.hw2.info/CanAttack/edit" class="missingpage" title="Create this page">CanAttack</a>. Even though it's obsolete, it's still in there. Info from original post by Mecha.
+<span id="comment_15"></span>Fixed 3rd argument for <a href="CanAttack">CanAttack</a>. Even though it's obsolete, it's still in there. Info from original post by Mecha.
 
--- <a href="http://wiki.hw2.info/TmPhoenix/edit" class="missingpage" title="Create this page">TmPhoenix</a> (2003-10-12 15:33:48)
+-- <a href="TmPhoenix">TmPhoenix</a> (2003-10-12 15:33:48)
 
-<span id="comment_87"></span>Is the <a href="http://wiki.hw2.info/CanAttack/edit" class="missingpage" title="Create this page">CanAttack</a> ability limited to eight exceptions?
+<span id="comment_87"></span>Is the <a href="CanAttack">CanAttack</a> ability limited to eight exceptions?
 
 -- [MiKail](MiKail) (2004-01-24 18:23:13)
 
@@ -615,11 +615,11 @@ Fixed <a href="http://wiki.hw2.info/CloakAbility/edit" class="missingpage" title
 
 -- [SunTzu](SunTzu) (2006-01-18 15:23:46)
 
-<span id="comment_470"></span>While tweaking cloaking on a ship, I noticed the \<fEnergyCutoff\> on <a href="http://wiki.hw2.info/CloakAbility/edit" class="missingpage" title="Create this page">CloakAbility</a> is wrong. It should be \<fMaxEnergy\> or something similar.
+<span id="comment_470"></span>While tweaking cloaking on a ship, I noticed the \<fEnergyCutoff\> on <a href="CloakAbility">CloakAbility</a> is wrong. It should be \<fMaxEnergy\> or something similar.
 
--- <a href="http://wiki.hw2.info/PaulDiederich/edit" class="missingpage" title="Create this page">PaulDiederich</a> (2006-05-12 21:00:23)
+-- <a href="PaulDiederich">PaulDiederich</a> (2006-05-12 21:00:23)
 
-[Page History](http://wiki.hw2.info/FunctionaddAbility/history "Click to view recent edits to this page") :: [2007-09-01 13:12:41](http://wiki.hw2.info/FunctionaddAbility/revisions "Click to view recent revisions list for this page") [<img src="http://wiki.hw2.info/images/xml.png" width="36" height="14" alt="XML" />](http://wiki.hw2.info/FunctionaddAbility/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [NickersonM](NickersonM) :: Search:
+[Page History](FunctionaddAbility/history "Click to view recent edits to this page") :: [2007-09-01 13:12:41](FunctionaddAbility/revisions "Click to view recent revisions list for this page") [<img src="images/xml.png" width="36" height="14" alt="XML" />](FunctionaddAbility/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [NickersonM](NickersonM) :: Search:
 
 <a href="http://validator.w3.org/check/referer" class="ext">Valid XHTML 1.0 Transitional</a>
 
