@@ -11,7 +11,7 @@ puts markdown.to_html
 **HW2 Bugs, Issues, and Workarounds**
  **Game Exploits**
 
--   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=26920)![http://forums.relicnews.com/showthread.php?t=26920](http://wiki.hw2.info/images/url.png).
+-   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=26920)![http://forums.relicnews.com/showthread.php?t=26920].
 
  **Data Modding Related Issues**
 
