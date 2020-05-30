@@ -18,8 +18,8 @@ puts markdown.to_html
 -   **Campaigns**
     -   Custom campaigns cannot be selected from within the default UI. They can only be loaded via the command-line switch.
     -   Campaign descriptions and level thumbnails should be listed in "\*.campaign" files, IMO.
-    -   Cannot load levels/maps from outside the (largely) hardcoded level-selection screen. Workaround suggested in [this post](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?p=1558601#post1558601)![http://forums.relicnews.com/showthread.php?p=1558601\#post1558601](http://wiki.hw2.info/images/url.png).
-    -   Race is set to 1 (Hiigaran) by default in singleplayer campaigns; and, there does not seem to be any way around except by reversing the order of races in "races.lua". See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=87287)![http://forums.relicnews.com/showthread.php?t=87287](http://wiki.hw2.info/images/url.png).
+    -   Cannot load levels/maps from outside the (largely) hardcoded level-selection screen. Workaround suggested in [this post](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?p=1558601#post1558601)![http://forums.relicnews.com/showthread.php?p=1558601\#post1558601](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
+    -   Race is set to 1 (Hiigaran) by default in singleplayer campaigns; and, there does not seem to be any way around except by reversing the order of races in "races.lua". See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=87287)![http://forums.relicnews.com/showthread.php?t=87287](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
 -   **Game Rules**
     -   It would be better if the entrance of the MS out of hyperspace at the beginning of play were done via scripting, since the workaround for delaying/modifying this is ugly.
     -   Need more functions to handle subsystems.
@@ -38,7 +38,7 @@ puts markdown.to_html
     -   Can't dock Movers with Battlecruisers.
     -   Can't retire captured carrier modules, but can retire captured mothership modules.
     -   Ships will only use one (the first) launch path, even when several exist.
-    -   Can't build ships from other races. There have been some workarounds suggested. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=91387)![http://forums.relicnews.com/showthread.php?t=91387](http://wiki.hw2.info/images/url.png).
+    -   Can't build ships from other races. There have been some workarounds suggested. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=91387)![http://forums.relicnews.com/showthread.php?t=91387](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
     -   A greater number of ships may temporarily dock with a target ship than is specified for the target ship's shiphold size.
 -   **AI**
     -   AI doesn't avoid radioactive nebulae.
@@ -50,12 +50,12 @@ puts markdown.to_html
     -   AI doesn't use Keeper ships. This is easily fixed by editing "data\\ai\\classdef.lua".
     -   AI quits playing after it runs out of production/resourcing options.
 -   **Starting Fleets**
-    -   Starting fleets are per-race, only. Per-player-and-race starting fleets would be better. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=25411)![http://forums.relicnews.com/showthread.php?t=25411](http://wiki.hw2.info/images/url.png).
+    -   Starting fleets are per-race, only. Per-player-and-race starting fleets would be better. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=25411)![http://forums.relicnews.com/showthread.php?t=25411](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
     -   Collectors should be listed within the mothership's shiphold in the starting fleet luas rather than being listed seperately (...and having to resort to a crude hack to make them exit the shiphold as a result).
 -   **Madstate**
-    -   Animations often work better if they start on frame 2 instead of frame 1, for some reason. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=55428)![http://forums.relicnews.com/showthread.php?t=55428](http://wiki.hw2.info/images/url.png). Quote from the RDN docs: *"NEVER create keyframes at frame 0! Start at frame 1"*. Counting beginning with zero, frame 0 is the first frame and frame 1 is the second.
+    -   Animations often work better if they start on frame 2 instead of frame 1, for some reason. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=55428)![http://forums.relicnews.com/showthread.php?t=55428](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png). Quote from the RDN docs: *"NEVER create keyframes at frame 0! Start at frame 1"*. Counting beginning with zero, frame 0 is the first frame and frame 1 is the second.
 -   **UI**
-    -   On large maps, when a ship is past a certain distance from the camera, it cannot be selected using the mouse (even though it can still be seen). It's tactical icon will also disappear when this is the case; so, it's probably due to a setting in the .ship file. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=65911)![http://forums.relicnews.com/showthread.php?t=65911](http://wiki.hw2.info/images/url.png). Change the farClip value in "ui\\camera.lua".
+    -   On large maps, when a ship is past a certain distance from the camera, it cannot be selected using the mouse (even though it can still be seen). It's tactical icon will also disappear when this is the case; so, it's probably due to a setting in the .ship file. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=65911)![http://forums.relicnews.com/showthread.php?t=65911](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png). Change the farClip value in "ui\\camera.lua".
     -   Sometimes the "Edit Profile" menu doesn't leave the screen (e.g., when the host leaves the game setup screen while you're editing your profile). This happens with other menus, too.
     -   Very laggy! It is often becomes difficult to add/remove ships to/from contol groups using the mouse, or to assign a target to a ship.
     -   The level name isn't displayed in the game setup screen when joining a game with a custom level.
@@ -68,20 +68,20 @@ puts markdown.to_html
     -   The kick player dialog steals focus from the chat window. This is really annoying.
 -   **Levels**
     -   It should not be possible to add clouds or pebbles to a level from within the **DetermChunk** portion of a level file, as they do not get saved along with the rest of the map data when saving the game.
-    -   There may be issues, where programmatically creating start positions causes games to de-sync in multiplayer (but not in skirmish). See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=89346)![http://forums.relicnews.com/showthread.php?t=89346](http://wiki.hw2.info/images/url.png).
+    -   There may be issues, where programmatically creating start positions causes games to de-sync in multiplayer (but not in skirmish). See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=89346)![http://forums.relicnews.com/showthread.php?t=89346](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
     -   Can't have "extra" CPU players like you could in HW1. There is a maximum limit of six players in a game; and, all six players are visible in the game-setup screen.
 -   **Other**
     -   When added to the HW2 shortcut, the "-GameRule" flag is often ignored (I think).
     -   As of the 1.1 patch, the [randomseed](Functionrandomseed) function is ignored. What the devs could have done is created a global variable containing a random seed value. This way map authors would have the choice whether to use a random seed value or a pre-defined seed value.
     -   Lua tables start with index number 1. Some tables, such as the 'player' table in level files, begin with index number 0. Unfortunately, Lua treats index number 0 like a string index--making iterating through tables difficult.
 -   **Missions**
-    -   Game-stopping bug in Mission 12. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=16516)![http://forums.relicnews.com/showthread.php?t=16516](http://wiki.hw2.info/images/url.png).
+    -   Game-stopping bug in Mission 12. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=16516)![http://forums.relicnews.com/showthread.php?t=16516](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
 -   **Multiplayer**
     -   Kicking players should be done via a vote, IMO.
 -   **Stuff that can only be done in Maya**
-    -   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=92914)![http://forums.relicnews.com/showthread.php?t=92914](http://wiki.hw2.info/images/url.png).
+    -   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=92914)![http://forums.relicnews.com/showthread.php?t=92914](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
 
- **Engine Limitations** *(also, see this [thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=91387)![http://forums.relicnews.com/showthread.php?t=91387](http://wiki.hw2.info/images/url.png))*
+ **Engine Limitations** *(also, see this [thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=91387)![http://forums.relicnews.com/showthread.php?t=91387](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png))*
 
 -   **Object Size Limit:**
     -   Objects cannot be larger than somewhere around 25000 units. One solution is to split a model up into several sections and then bind them together. Please update this with the correct info, and a link to a discussion thread, preferably. -Mikail
@@ -90,16 +90,16 @@ puts markdown.to_html
 -   **Render Distance Limit:**
     -   There is a **farClip** value in "camera.lua". Objects beyond this distance from the camera are not rendered. This makes creating/playing on large maps difficult.
 -   **Very Large Objects (VLOs) & Collision:**
-    -   Collision meshes can only take the shape of a rectangular prism. In order to have more complex collision meshes, you'll have to split your model into several smaller objects. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=23234)![http://forums.relicnews.com/showthread.php?t=23234](http://wiki.hw2.info/images/url.png) and [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=90180)![http://forums.relicnews.com/showthread.php?t=90180](http://wiki.hw2.info/images/url.png).
+    -   Collision meshes can only take the shape of a rectangular prism. In order to have more complex collision meshes, you'll have to split your model into several smaller objects. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=23234)![http://forums.relicnews.com/showthread.php?t=23234](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png) and [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=90180)![http://forums.relicnews.com/showthread.php?t=90180](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
 -   The hyperspace effect is hardcoded.
 -   **Performance**
-    -   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=66404)![http://forums.relicnews.com/showthread.php?t=66404](http://wiki.hw2.info/images/url.png) and [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=83025)![http://forums.relicnews.com/showthread.php?t=83025](http://wiki.hw2.info/images/url.png).
+    -   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=66404)![http://forums.relicnews.com/showthread.php?t=66404](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png) and [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=83025)![http://forums.relicnews.com/showthread.php?t=83025](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
 -   **Game Recordings**
-    -   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=49648)![http://forums.relicnews.com/showthread.php?t=49648](http://wiki.hw2.info/images/url.png) and [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=74824)![http://forums.relicnews.com/showthread.php?t=74824](http://wiki.hw2.info/images/url.png).
+    -   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=49648)![http://forums.relicnews.com/showthread.php?t=49648](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png) and [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=74824)![http://forums.relicnews.com/showthread.php?t=74824](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
 -   **No. Polygons**
-    -   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=85263)![http://forums.relicnews.com/showthread.php?t=85263](http://wiki.hw2.info/images/url.png).
+    -   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=85263)![http://forums.relicnews.com/showthread.php?t=85263](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
 -   **Differences with Mac version**
-    -   See [this thread](http://www.pds.hwaccess.net/forum/viewthread.php?forum_id=13&thread_id=28)![http://www.pds.hwaccess.net/forum/viewthread.php?forum\_id=13&thread\_id=28](http://wiki.hw2.info/images/url.png) and [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=92225)![http://forums.relicnews.com/showthread.php?t=92225](http://wiki.hw2.info/images/url.png).
+    -   See [this thread](http://www.pds.hwaccess.net/forum/viewthread.php?forum_id=13&thread_id=28)![http://www.pds.hwaccess.net/forum/viewthread.php?forum\_id=13&thread\_id=28](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png) and [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=92225)![http://forums.relicnews.com/showthread.php?t=92225](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
 
  **Bugs/Errors/Typos**
 
@@ -112,7 +112,7 @@ puts markdown.to_html
 -   'data\\scripts\\scar\\scar\_util.lua' contains many instances of poorly-formed strings.
 -   The 'vgr\_prisonstation' (as well as its special sensors module) is missing an icon in 'shipicons.lua'.
 -   If you zoom in real close to a ship, the level light source will shine through the model.
--   Level glare set using the [setGlareIntensity](FunctionsetGlareIntensity) function doesn't work with all graphics chipsets/drivers. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=94053)![http://forums.relicnews.com/showthread.php?t=94053](http://wiki.hw2.info/images/url.png).
+-   Level glare set using the [setGlareIntensity](FunctionsetGlareIntensity) function doesn't work with all graphics chipsets/drivers. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=94053)![http://forums.relicnews.com/showthread.php?t=94053](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
 -   **Tech Sharing**
     -   If you've researched, say, Battlecruisers or Destroyers and you transfer a ship with a Capital Module, your teammate benifits from your research and is able to build those ships.
 -   **Badge Glitch**
@@ -126,12 +126,12 @@ puts markdown.to_html
 
  **Related Pages**
 
-[Elite modding taskforce: what needs to be figured out?](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=29009)![http://forums.relicnews.com/showthread.php?t=29009](http://wiki.hw2.info/images/url.png)
+[Elite modding taskforce: what needs to be figured out?](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=29009)![http://forums.relicnews.com/showthread.php?t=29009](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png)
 
 There are no comments on this page. [[Add comment](http://wiki.hw2.info/BugsReference?show_comments=1#comments)]
 
 [Page History](http://wiki.hw2.info/BugsReference/history "Click to view recent edits to this page") :: [2007-03-06 22:11:37](http://wiki.hw2.info/BugsReference/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/BugsReference/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail) :: Search:
 
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
+[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png)
 
 Page was generated in 0.0899 seconds
