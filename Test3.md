@@ -29,18 +29,18 @@ Most abilities can either start out active or inactive. If inactive, the ability
   
 
 - **MoveCommand**
-    - **MoveCommand**
-  
-        - **addAbility(\<rShip\>, "MoveCommand", \<bIsActive\>, \<bOneShot\>)**
 
-  
-        - **Example**
 
-  
-            - `addAbility(NewShipType, "MoveCommand", 1, 0)`
+    - **addAbility(\<rShip\>, "MoveCommand", \<bIsActive\>, \<bOneShot\>)**
 
-  
-        - **Arguments**  
+
+    - **Example**
+
+
+        - `addAbility(NewShipType, "MoveCommand", 1, 0)`
+
+
+    - **Arguments**  
     - **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bOneShot\>**: can the ship move only a total of one times (e.g., platforms)? (0 = no, 1 = yes)
 
