@@ -2,6 +2,13 @@ Homeworld 2 : [BugsReference](BugsReference)
 
 **[Function Reference](FunctionReference)** :: [Scope Reference](ScopeReference) :: [Variable Reference](VariableReference)
 
+**Lua Markup Example**
+```lua
+addSphere("CarrierFleeSphere", {6010, 0, -30508,}, 434.294)
+addAbility(NewShipType, "MoveCommand", 1, 0)
+addAbility(NewShipType, "CanDock", 1, 0)
+```
+
 **HW2 Bugs, Issues, and Workarounds**
  **Game Exploits**
 
@@ -129,11 +136,3 @@ There are no comments on this page. [[Add comment](http://wiki.hw2.info/BugsRefe
 [Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png)
 
 Page was generated in 0.0899 seconds
-
-Lua Markup
-```lua
-addSphere("CarrierFleeSphere", {6010, 0, -30508,}, 434.294)
-require 'redcarpet'
-markdown = Redcarpet.new("Hello World!")
-puts markdown.to_html
-```
