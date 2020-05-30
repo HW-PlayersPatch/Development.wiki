@@ -9,16 +9,16 @@ addAbility(NewShipType, "MoveCommand", 1, 0)
 addAbility(NewShipType, "CanDock", 1, 0)
 ```
 
-Homeworld 2 : [FunctionaddAbility](FunctionaddAbility.html)
+Homeworld 2 : [FunctionaddAbility](FunctionaddAbility)
 
-<span style="padding-left: 10px">**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)</span>
+**[Function Reference](FunctionReference)** :: [Scope Reference](ScopeReference) :: [Variable Reference](VariableReference)
 
 **addAbility(\<rShipTable\>, \<sAbilityName\>, ...see Abilities...)**  
   
 **Description**  
 
 Adds an ability to the ship, such as the ability to attack, cloak, or turn on a defense field. Found in ".ship" files.  
-Most abilities can either start out active or inactive. If inactive, the ability can be activated by researching an upgrade or building a subsystem (or by another ship using the [addShipAbility](FunctionAddShipAbility.html) function).
+Most abilities can either start out active or inactive. If inactive, the ability can be activated by researching an upgrade or building a subsystem (or by another ship using the [addShipAbility](FunctionAddShipAbility) function).
 
   
 **Example**  
@@ -34,7 +34,7 @@ Depends on the ability. See below...
 
   
 
-------------------------------------------------------------------------
+-----
 
   
 
@@ -42,7 +42,7 @@ Depends on the ability. See below...
 
   
 
--   **MoveCommand**
+- **MoveCommand**
 
   
 
@@ -66,7 +66,7 @@ Depends on the ability. See below...
   
   
 
--   **CanDock**
+- **CanDock**
 
   
 
@@ -90,7 +90,7 @@ Depends on the ability. See below...
   
   
 
--   **CanLaunch**
+- **CanLaunch**
 
   
 
@@ -113,7 +113,7 @@ No additional arguments.
   
   
 
--   **ShipHold**
+- **ShipHold**
 
   
 
@@ -131,8 +131,8 @@ No additional arguments.
 
 **Arguments**  
 
-**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active) <span class="notes">Note: this determines whether ships can dock and collectors come to this ship for resource dropoff. Also required for autolaunch.</span>  
-**\<fDropoffRate\>**: the number of RUs that can be unloaded here per second. <span class="notes">Note: for Hgn\_carrier/Vgr\_resourcecollector, 40 -\> 5 s, 4 -\> 50 s.</span>  
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active) Note: this determines whether ships can dock and collectors come to this ship for resource dropoff. Also required for autolaunch.  
+**\<fDropoffRate\>**: the number of RUs that can be unloaded here per second. Note: for Hgn\_carrier/Vgr\_resourcecollector, 40 -\> 5 s, 4 -\> 50 s.  
 **\<iShipholdSize\>**: the total number of ships that can dock within the shiphold.  
 **\<sEffectName\>**: the name of the effect to use for the rally point.  
 **\<sDockFamilies\>**: a comma-separated list of dock families that may stay in the shiphold when docked.  
@@ -142,7 +142,7 @@ No additional arguments.
   
   
 
--   **ParadeCommand**
+- **ParadeCommand**
 
   
 
@@ -165,7 +165,7 @@ No additional arguments.
   
   
 
--   **WaypointMove**
+- **WaypointMove**
 
   
 
@@ -188,7 +188,7 @@ No additional arguments.
   
   
 
--   **CaptureCommand**
+- **CaptureCommand**
 
   
 
@@ -212,7 +212,7 @@ No additional arguments.
   
   
 
--   **SalvageCommand**
+- **SalvageCommand**
 
   
 
@@ -235,7 +235,7 @@ No additional arguments.
   
   
 
--   **HyperspaceCommand**
+- **HyperspaceCommand**
 
   
 
@@ -257,13 +257,13 @@ No additional arguments.
 **\<fCostFactor\>**: multiplier for the cost of hyperspace.  
 **\<fCostMin\>**: minimum RU cost of hyperspacing.  
 **\<fCostMax\>**: maximum RU cost of hyperspacing.  
-**\<fRecoveryTime\>**: hyperspace recovery time. <span class="notes">Note: this is kind of vague. -Mikail - this denotes time it takes till the ship responds to orders after arrival - Daton</span>  
-**\<fTransitTime\>** hyperspace transit time. <span class="notes">Note: this is kind of vague. -Mikail - this denotes time it takes for the ship to arrive at the destination once it starts moving - Daton</span>
+**\<fRecoveryTime\>**: hyperspace recovery time. Note: this is kind of vague. -Mikail - this denotes time it takes till the ship responds to orders after arrival - Daton  
+**\<fTransitTime\>** hyperspace transit time. Note: this is kind of vague. -Mikail - this denotes time it takes for the ship to arrive at the destination once it starts moving - Daton
 
   
   
 
--   **CanAttack**
+- **CanAttack**
 
   
 
@@ -279,7 +279,7 @@ No additional arguments.
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<iNumberOfShips\>**: the number of ships in micro formations that ships form in combat (a value of 2 would cause the fighters to break in pairs).  
-**\<bKamikaze\>**: can the ship use kamikaze tactics? <span class="notes">Note: evillejedi's hotkey functions enable the player to use this in game, see <a href="http://forums.relicnews.com/showthread.php?t=61049" class="ext">this thread</a>![http://forums.relicnews.com/showthread.php?t=61049](http://wiki.hw2.info/images/url.png).</span>  
+**\<bKamikaze\>**: can the ship use kamikaze tactics? Note: evillejedi's hotkey functions enable the player to use this in game, see [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=61049)![https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=61049](https://wiki.creativecommons.org/skins/Vector/images/external-link-ltr-icon.png).  
 **\<bInterpolate\>**: can the ship interpolate targets?  
 **\<fSplitDelay\>**: the delay between formation splitting (in seconds).  
 **\<fDistanceMultiplier\>**: the distance multiplier from target before attack styles get control.  
@@ -290,7 +290,7 @@ No additional arguments.
   
   
 
--   **GuardCommand**
+- **GuardCommand**
 
   
 
@@ -315,7 +315,7 @@ No additional arguments.
   
   
 
--   **Harvest**
+- **Harvest**
 
   
 
@@ -339,7 +339,7 @@ No additional arguments.
   
   
 
--   **CanBuildShips**
+- **CanBuildShips**
 
   
 
@@ -364,7 +364,7 @@ No additional arguments.
   
   
 
--   **FormHyperspaceGateCommand**
+- **FormHyperspaceGateCommand**
 
   
 
@@ -386,7 +386,7 @@ No additional arguments.
   
   
 
--   **HyperspaceViaGateCommand**
+- **HyperspaceViaGateCommand**
 
   
 
@@ -407,7 +407,7 @@ No additional arguments.
   
   
 
--   **CanBeCaptured**
+- **CanBeCaptured**
 
   
 
@@ -431,7 +431,7 @@ No additional arguments.
   
   
 
--   **CanBeSalvaged**
+- **CanBeSalvaged**
 
   
 
@@ -443,7 +443,7 @@ No additional arguments.
 
   
 
-`` <span class="notes">Note: Function used in single player mission to salvage offline Mover. See file kpr\_mover\_salvage.ship for example. Also note that dock family is set to large salvage. not sure if that makes a difference to functionality though. -nyram</span>
+`  ` Note: Function used in single player mission to salvage offline Mover. See file kpr\_mover\_salvage.ship for example. Also note that dock family is set to large salvage. not sure if that makes a difference to functionality though. -nyram
 
   
 
@@ -454,7 +454,7 @@ No additional arguments.
   
   
 
--   **SensorPing**
+- **SensorPing**
 
   
 
@@ -480,7 +480,7 @@ No additional arguments.
   
   
 
--   **CanBeRepaired**
+- **CanBeRepaired**
 
   
 
@@ -503,7 +503,7 @@ No additional arguments.
   
   
 
--   **RepairCommand**
+- **RepairCommand**
 
   
 
@@ -529,7 +529,7 @@ No additional arguments.
   
   
 
--   **CloakAbility**
+- **CloakAbility**
 
   
 
@@ -545,7 +545,7 @@ No additional arguments.
 **Arguments**  
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
-**\<iCloakNumber\>**: value of cloaking. <span class="notes">note: this is kind of vague. -Mikail</span> <span class="notes">In tuning.xls, they say it is assessed against the enemy sensor detection strength to determine if the ship is detected -SunTzu</span>  
+**\<iCloakNumber\>**: value of cloaking. note: this is kind of vague. -Mikail In tuning.xls, they say it is assessed against the enemy sensor detection strength to determine if the ship is detected -SunTzu  
 **\<fCloakRadius\>**: the radius within which other ships will also be cloaked.  
 **\<fEnergyCutoff\>**: if the remaining energy is this much or lower, the ship will decloak.  
 **\<fEnergyUsage\>**: amount of energy used per second while cloaked.  
@@ -556,7 +556,7 @@ No additional arguments.
   
   
 
--   **SpecialAttack**
+- **SpecialAttack**
 
   
 
@@ -577,7 +577,7 @@ No additional arguments.
   
   
 
--   **RetireAbility**
+- **RetireAbility**
 
   
 
@@ -601,7 +601,7 @@ No additional arguments.
   
   
 
--   **MinelayerAbility**
+- **MinelayerAbility**
 
   
 
@@ -621,12 +621,12 @@ No additional arguments.
 
 **\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
 **\<bTimeToLay\>**: the amount of time required to lay a mine (in seconds).  
-`` <span class="notes">Note: this ability must be enable if you want the ship able to shoot attackable missile</span>
+`  ` Note: this ability must be enable if you want the ship able to shoot attackable missile
 
   
   
 
--   **DefenseFieldAbility**
+- **DefenseFieldAbility**
 
   
 
@@ -654,7 +654,7 @@ No additional arguments.
   
   
 
--   **DefenseFieldShieldAbility**
+- **DefenseFieldShieldAbility**
 
   
 
@@ -677,7 +677,7 @@ No additional arguments.
   
   
 
--   **HyperspaceInhibitorAbility**
+- **HyperspaceInhibitorAbility**
 
   
 
@@ -702,65 +702,65 @@ No additional arguments.
   
 **Related Pages:**  
 
-[addShipAbility()](FunctionAddShipAbility.html)
+[addShipAbility()](FunctionAddShipAbility)
 
-<a href="http://forums.relicnews.com/showthread.php?s=&amp;threadid=18156" class="ext">Information Provided by mecha</a>![http://forums.relicnews.com/showthread.php?s=&threadid=18156](http://wiki.hw2.info/images/url.png)
+[Information Provided by mecha](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?s=&threadid=18156)![https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?s=\&threadid=18156](https://wiki.creativecommons.org/skins/Vector/images/external-link-ltr-icon.png)
 
-[Function Reference](FunctionReference.html)
+[Function Reference](FunctionReference)
 
-<span id="comments"> </span>Comments \[[Hide comments/form](http://wiki.hw2.info/FunctionaddAbility?show_comments=0)\]
+ Comments \[[Hide comments/form](FunctionaddAbility?show_comments=0)\]
 
-<span id="comment_6"></span>Added function description.  
-Added <a href="http://wiki.hw2.info/CanAttack/edit" class="missingpage" title="Create this page">CanAttack</a> example.  
-Improved or added descriptions to almost all arguments for <a href="http://wiki.hw2.info/CanAttack/edit" class="missingpage" title="Create this page">CanAttack</a>, <a href="http://wiki.hw2.info/CloakAbility/edit" class="missingpage" title="Create this page">CloakAbility</a>, [DefenseFieldAbility](DefenseFieldAbility.html), and <a href="http://wiki.hw2.info/DefenseFieldShieldAbility/edit" class="missingpage" title="Create this page">DefenseFieldShieldAbility</a>.  
+Added function description.  
+Added [CanAttack](CanAttack) example.  
+Improved or added descriptions to almost all arguments for [CanAttack](CanAttack), [CloakAbility](CloakAbility), [DefenseFieldAbility](DefenseFieldAbility), and [DefenseFieldShieldAbility](DefenseFieldShieldAbility).  
 Fixed double-double quote typo with ability names.  
-Fixed <a href="http://wiki.hw2.info/CloakAbility/edit" class="missingpage" title="Create this page">CloakAbility</a> example.
+Fixed [CloakAbility](CloakAbility) example.
 
--- [RangerHW](RangerHW.html) (2003-10-08 11:18:59)
+\-- [RangerHW](RangerHW) (2003-10-08 11:18:59)
 
-<span id="comment_15"></span>Fixed 3rd argument for <a href="http://wiki.hw2.info/CanAttack/edit" class="missingpage" title="Create this page">CanAttack</a>. Even though it's obsolete, it's still in there. Info from original post by Mecha.
+Fixed 3rd argument for [CanAttack](CanAttack). Even though it's obsolete, it's still in there. Info from original post by Mecha.
 
--- <a href="http://wiki.hw2.info/TmPhoenix/edit" class="missingpage" title="Create this page">TmPhoenix</a> (2003-10-12 15:33:48)
+\-- [TmPhoenix](TmPhoenix) (2003-10-12 15:33:48)
 
-<span id="comment_87"></span>Is the <a href="http://wiki.hw2.info/CanAttack/edit" class="missingpage" title="Create this page">CanAttack</a> ability limited to eight exceptions?
+Is the [CanAttack](CanAttack) ability limited to eight exceptions?
 
--- [MiKail](MiKail.html) (2004-01-24 18:23:13)
+\-- [MiKail](MiKail) (2004-01-24 18:23:13)
 
-<span id="comment_88"></span>Where can I find a full list of abilities?
+Where can I find a full list of abilities?
 
--- [MiKail](MiKail.html) (2004-01-24 18:50:06)
+\-- [MiKail](MiKail) (2004-01-24 18:50:06)
 
-<span id="comment_253"></span>Can't change the [DefenseFieldAbility](DefenseFieldAbility.html). There are errors in it. Here are the correct arguments:  
-1. Ability Enabled By Default (Boolean)  
-2. Field On By Default (Boolean)  
-3. Radius to Defend Other Ships  
-4. Energy Reserve (Energy available in storage)  
-5. Min Energy Before Enabled (Minimum amount of energy needed before the ship can turn on the field.)  
-6. Energy Consumption Rate (Amount of energy used per unit time to maintain the field.)  
-7. Recharge Rate (Amount of energy recharged per unit time.)  
-8. Unknown  
-9. Effect File Name (Determines the appearance of the field based.)
+Can't change the [DefenseFieldAbility](DefenseFieldAbility). There are errors in it. Here are the correct arguments:  
+1\. Ability Enabled By Default (Boolean)  
+2\. Field On By Default (Boolean)  
+3\. Radius to Defend Other Ships  
+4\. Energy Reserve (Energy available in storage)  
+5\. Min Energy Before Enabled (Minimum amount of energy needed before the ship can turn on the field.)  
+6\. Energy Consumption Rate (Amount of energy used per unit time to maintain the field.)  
+7\. Recharge Rate (Amount of energy recharged per unit time.)  
+8\. Unknown  
+9\. Effect File Name (Determines the appearance of the field based.)
 
--- [PaulTWang](PaulTWang.html) (2004-10-24 21:24:21)
+\-- [PaulTWang](PaulTWang) (2004-10-24 21:24:21)
 
-<span id="comment_254"></span>I just realized how strangely the developer programmed this ability. Read the [DefenseFieldAbility](DefenseFieldAbility.html) comment page for my updated list.
+I just realized how strangely the developer programmed this ability. Read the [DefenseFieldAbility](DefenseFieldAbility) comment page for my updated list.
 
--- [PaulTWang](PaulTWang.html) (2004-10-24 22:22:04)
+\-- [PaulTWang](PaulTWang) (2004-10-24 22:22:04)
 
-<span id="comment_323"></span>[DefenseFieldAbility](DefenseFieldAbility.html) now corrected
+[DefenseFieldAbility](DefenseFieldAbility) now corrected
 
--- AMontpellier-152-1-41-49.w81-251.abo.wanadoo.fr (2005-11-15 11:27:53)
+\-- AMontpellier-152-1-41-49.w81-251.abo.wanadoo.fr (2005-11-15 11:27:53)
 
-<span id="comment_344"></span>Removed the hesitation about kamikaze attacks. They do work.
+Removed the hesitation about kamikaze attacks. They do work.
 
--- [SunTzu](SunTzu.html) (2006-01-18 15:23:46)
+\-- [SunTzu](SunTzu) (2006-01-18 15:23:46)
 
-<span id="comment_470"></span>While tweaking cloaking on a ship, I noticed the \<fEnergyCutoff\> on <a href="http://wiki.hw2.info/CloakAbility/edit" class="missingpage" title="Create this page">CloakAbility</a> is wrong. It should be \<fMaxEnergy\> or something similar.
+While tweaking cloaking on a ship, I noticed the \<fEnergyCutoff\> on [CloakAbility](CloakAbility) is wrong. It should be \<fMaxEnergy\> or something similar.
 
--- <a href="http://wiki.hw2.info/PaulDiederich/edit" class="missingpage" title="Create this page">PaulDiederich</a> (2006-05-12 21:00:23)
+\-- [PaulDiederich](PaulDiederich) (2006-05-12 21:00:23)
 
-[Page History](http://wiki.hw2.info/FunctionaddAbility/history "Click to view recent edits to this page") :: [2007-09-01 13:12:41](http://wiki.hw2.info/FunctionaddAbility/revisions "Click to view recent revisions list for this page") [<img src="http://wiki.hw2.info/images/xml.png" width="36" height="14" alt="XML" />](http://wiki.hw2.info/FunctionaddAbility/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [NickersonM](NickersonM.html) :: Search:
 
-<a href="http://validator.w3.org/check/referer" class="ext">Valid XHTML 1.0 Transitional</a>![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: <a href="http://jigsaw.w3.org/css-validator/check/referer" class="ext">Valid CSS</a>![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by <a href="http://wikka.jsnx.com/" class="ext">Wikka Wakka Wiki 1.1.6.1</a>![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
 
-Page was generated in 0.3109 seconds
+
+
+
