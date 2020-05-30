@@ -400,7 +400,7 @@ No additional arguments.
 
 -   **HyperspaceInhibitorAbility**
 
-**addAbility(\<rShip\>, "HyperspaceInhibitorAbility", \<bIsActive\>, \<bInhibitorRadius\>)**
+    - **addAbility(\<rShip\>, "HyperspaceInhibitorAbility", \<bIsActive\>, \<bInhibitorRadius\>)**
 
 **Example**
 
