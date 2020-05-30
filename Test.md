@@ -1,4 +1,4 @@
-Homeworld 2 : [BugsReference](BugsReference)
+Karos Graveyard : [BugsReference](BugsReference)
 
 **[Function Reference](FunctionReference)** :: [Scope Reference](ScopeReference) :: [Variable Reference](VariableReference)
 
