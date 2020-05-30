@@ -1,3 +1,10 @@
+![Tux, the Linux mascot](/assets/images/tux.png)
+![Tux, the Linux mascot]
+![Tux, the Linux mascot
+Tux, the Linux mascot
+[Tux, the Linux mascot](D)
+![Tux, the Linux mascot](X)
+
 Homeworld 2 : [FunctionaddAbility](FunctionaddAbility.html)
 
 **[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
