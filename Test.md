@@ -9,11 +9,6 @@ addAbility(NewShipType, "MoveCommand", 1, 0)
 addAbility(NewShipType, "CanDock", 1, 0)
 ```
 
-**HW2 Bugs, Issues, and Workarounds**
- **Game Exploits**
-
--   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=26920)![http://forums.relicnews.com/showthread.php?t=26920](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png)
-
  **Data Modding Related Issues**
 
 -   **Campaigns**
