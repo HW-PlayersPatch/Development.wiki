@@ -1,26 +1,6 @@
-Karos Graveyard : [BugsReference](BugsReference)
-
-**[Function Reference](FunctionReference)** :: [Scope Reference](ScopeReference) :: [Variable Reference](VariableReference)
-
 * test  
     * test  
         * test
-
-test  
-    * test  
-        * test
-
-test  
-    test  
-        * test
-
-    test1  
-    test2
-
-    test3
-
-    test4  
-        test5
 
 **Lua Markup Example**
 ```lua
@@ -29,125 +9,758 @@ addAbility(NewShipType, "MoveCommand", 1, 0)
 addAbility(NewShipType, "CanDock", 1, 0)
 ```
 
- **Data Modding Related Issues**
+Homeworld 2 : [FunctionaddAbility](FunctionaddAbility.html)
 
--   **Campaigns**
-    -   Custom campaigns cannot be selected from within the default UI. They can only be loaded via the command-line switch.
-    -   Campaign descriptions and level thumbnails should be listed in "\*.campaign" files, IMO.
-    -   Cannot load levels/maps from outside the (largely) hardcoded level-selection screen. Workaround suggested in [this post](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?p=1558601#post1558601)![http://forums.relicnews.com/showthread.php?p=1558601\#post1558601](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
-    -   Race is set to 1 (Hiigaran) by default in singleplayer campaigns; and, there does not seem to be any way around except by reversing the order of races in "races.lua". See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=87287)![http://forums.relicnews.com/showthread.php?t=87287](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
--   **Game Rules**
-    -   It would be better if the entrance of the MS out of hyperspace at the beginning of play were done via scripting, since the workaround for delaying/modifying this is ugly.
-    -   Need more functions to handle subsystems.
-    -   Need a function to save persistent data in skirmishes.
-    -   Automatic resource harvesting at the end of missions is really annoying. Auto-harvesting is easily disabled; however, one would still need to provide the player with a means to end the mission manually (e.g., by mapping the function to an unused key).
-    -   Victory conditions based on the number of build-capable ships don't work so well when build capabilities are added to such things as fighters, corvettes and frigates. that is not such a problem; you can easily add another condition to the game ending chunk (like the ships being of capital attack family) - [SunTzu](SunTzu)
-    -   New, scripted commands (such as evillejedi's kamikaze command) cause de-syncs in multiplayer. Players affecting deterministic data is not permitted in gamerules.
--   **Weapons**
-    -   Weapons with "gimble" setting will not periodically update their targeting assignment even if secondary target engagement and independent scanning is enabled. These will "stick" their target to the one designated either by the player, or the ship's selected target. If no target is selected, then the Gimble weapon will scan once, then "stick" to that regardless of whether it is within field of traverse or not. Use **AnimatedTurret** if you'd like to have weapons independently selecting and engaging targets without player input. Vagyr and HGN Mothership defense guns function much better as **AnimatedTurret** setting. Note that this does not require an actual turret model, see Vagyr Battlecruiser's side hull lasers.
-    -   Munitions don't take dustcloud or nebula damage.
--   **Ships**
-    -   Resource collectors tend go clear across the map in search of ships to deliver their salvage to -- even when a suitable destination is close at hand.
-    -   There should be a scripting method for getting/setting the inclination and azimuth of a ship, relative to the map plane. Currently this can only be done in the .level file.
-    -   Marine frigates will continue their approach, even when their target is no longer visible (or no longer appears in sensors).
-    -   One shouldn't be able to retire ships inside battlecruisers, IMO.
-    -   Can't dock Movers with Battlecruisers.
-    -   Can't retire captured carrier modules, but can retire captured mothership modules.
-    -   Ships will only use one (the first) launch path, even when several exist.
-    -   Can't build ships from other races. There have been some workarounds suggested. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=91387)![http://forums.relicnews.com/showthread.php?t=91387](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
-    -   A greater number of ships may temporarily dock with a target ship than is specified for the target ship's shiphold size.
--   **AI**
-    -   AI doesn't avoid radioactive nebulae.
-    -   AI doesn't use minelayers.
-    -   AI never uses command corvettes.This can be changed in the AI building script. However the RDN docs say that AI cannot properly use the command corvettes when they build them.
-    -   AI never repairs its own ships.
-    -   AI never retires ships or subsystems.
-    -   AI doesn't use EMP.
-    -   AI doesn't use Keeper ships. This is easily fixed by editing "data\\ai\\classdef.lua".
-    -   AI quits playing after it runs out of production/resourcing options.
--   **Starting Fleets**
-    -   Starting fleets are per-race, only. Per-player-and-race starting fleets would be better. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=25411)![http://forums.relicnews.com/showthread.php?t=25411](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
-    -   Collectors should be listed within the mothership's shiphold in the starting fleet luas rather than being listed seperately (...and having to resort to a crude hack to make them exit the shiphold as a result).
--   **Madstate**
-    -   Animations often work better if they start on frame 2 instead of frame 1, for some reason. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=55428)![http://forums.relicnews.com/showthread.php?t=55428](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png). Quote from the RDN docs: *"NEVER create keyframes at frame 0! Start at frame 1"*. Counting beginning with zero, frame 0 is the first frame and frame 1 is the second.
--   **UI**
-    -   On large maps, when a ship is past a certain distance from the camera, it cannot be selected using the mouse (even though it can still be seen). It's tactical icon will also disappear when this is the case; so, it's probably due to a setting in the .ship file. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=65911)![http://forums.relicnews.com/showthread.php?t=65911](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png). Change the farClip value in "ui\\camera.lua".
-    -   Sometimes the "Edit Profile" menu doesn't leave the screen (e.g., when the host leaves the game setup screen while you're editing your profile). This happens with other menus, too.
-    -   Very laggy! It is often becomes difficult to add/remove ships to/from contol groups using the mouse, or to assign a target to a ship.
-    -   The level name isn't displayed in the game setup screen when joining a game with a custom level.
-    -   Can't use the keyboard to navigate through the front-end menus. This can probably be made to work by modifying "keybidings.lua" (in the "locale\\english\\scripts\\" directory). Can probably even make the bound actions vary depending on the currently-active screen. -Mikail
-    -   It would be nice to be able to view more than one thumbnail per map.
-    -   More substantial text level descriptions would have been nice. One workaround is to add the text to the level thumbnail in a graphics program.
-    -   It would be better if one were able to select levels from more than one directory. This would make it possible to distribute levels made to work with specific mods, while still allowing the player player to play on maps meant for 'vanilla' HW2 when running the mod.
-    -   Clicking on the queue (accessed in game using the 'q' key) a second time should close the build/research window.
-    -   The Diplomacy menu is not available in Skirmish mode. (Arguably, this would give the player an unfair advantage over the CPU.)
-    -   The kick player dialog steals focus from the chat window. This is really annoying.
--   **Levels**
-    -   It should not be possible to add clouds or pebbles to a level from within the **DetermChunk** portion of a level file, as they do not get saved along with the rest of the map data when saving the game.
-    -   There may be issues, where programmatically creating start positions causes games to de-sync in multiplayer (but not in skirmish). See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=89346)![http://forums.relicnews.com/showthread.php?t=89346](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
-    -   Can't have "extra" CPU players like you could in HW1. There is a maximum limit of six players in a game; and, all six players are visible in the game-setup screen.
--   **Other**
-    -   When added to the HW2 shortcut, the "-GameRule" flag is often ignored (I think).
-    -   As of the 1.1 patch, the [randomseed](Functionrandomseed) function is ignored. What the devs could have done is created a global variable containing a random seed value. This way map authors would have the choice whether to use a random seed value or a pre-defined seed value.
-    -   Lua tables start with index number 1. Some tables, such as the 'player' table in level files, begin with index number 0. Unfortunately, Lua treats index number 0 like a string index--making iterating through tables difficult.
--   **Missions**
-    -   Game-stopping bug in Mission 12. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=16516)![http://forums.relicnews.com/showthread.php?t=16516](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
--   **Multiplayer**
-    -   Kicking players should be done via a vote, IMO.
--   **Stuff that can only be done in Maya**
-    -   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=92914)![http://forums.relicnews.com/showthread.php?t=92914](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
+<span style="padding-left: 10px">**[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)</span>
 
- **Engine Limitations** *(also, see this [thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=91387)![http://forums.relicnews.com/showthread.php?t=91387](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png))*
+**addAbility(\<rShipTable\>, \<sAbilityName\>, ...see Abilities...)**  
+  
+**Description**  
 
--   **Object Size Limit:**
-    -   Objects cannot be larger than somewhere around 25000 units. One solution is to split a model up into several sections and then bind them together. Please update this with the correct info, and a link to a discussion thread, preferably. -Mikail
--   **Object Number Limit:**
-    -   Through testing I have found out that you can have 5000 asteroids in a map, but not 10000. I don't know the exact cut-off number, and whether this applies to all objects. -Mikail
--   **Render Distance Limit:**
-    -   There is a **farClip** value in "camera.lua". Objects beyond this distance from the camera are not rendered. This makes creating/playing on large maps difficult.
--   **Very Large Objects (VLOs) & Collision:**
-    -   Collision meshes can only take the shape of a rectangular prism. In order to have more complex collision meshes, you'll have to split your model into several smaller objects. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=23234)![http://forums.relicnews.com/showthread.php?t=23234](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png) and [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=90180)![http://forums.relicnews.com/showthread.php?t=90180](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
--   The hyperspace effect is hardcoded.
--   **Performance**
-    -   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=66404)![http://forums.relicnews.com/showthread.php?t=66404](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png) and [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=83025)![http://forums.relicnews.com/showthread.php?t=83025](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
--   **Game Recordings**
-    -   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=49648)![http://forums.relicnews.com/showthread.php?t=49648](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png) and [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=74824)![http://forums.relicnews.com/showthread.php?t=74824](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
--   **No. Polygons**
-    -   See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=85263)![http://forums.relicnews.com/showthread.php?t=85263](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
--   **Differences with Mac version**
-    -   See [this thread](http://www.pds.hwaccess.net/forum/viewthread.php?forum_id=13&thread_id=28)![http://www.pds.hwaccess.net/forum/viewthread.php?forum\_id=13&thread\_id=28](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png) and [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=92225)![http://forums.relicnews.com/showthread.php?t=92225](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
+Adds an ability to the ship, such as the ability to attack, cloak, or turn on a defense field. Found in ".ship" files.  
+Most abilities can either start out active or inactive. If inactive, the ability can be activated by researching an upgrade or building a subsystem (or by another ship using the [addShipAbility](FunctionAddShipAbility.html) function).
 
- **Bugs/Errors/Typos**
+  
+**Example**  
 
--   The parameter **RequiredResearch** for **PlatformIonWeapons** in the Hiigaran "research.lua" is mispelled.
--   HW2 prints the following error message regarding the 16-bit color-depth setting. "do not show again has not been hooked up properly for this dialog. you must give your message a name" The pop-up window is not supposed to appear after you have checked the box.
--   "FrigateSpeedUpgrade2" is misnamed for all Vaygr ships.
--   "Fleet Defense" is mispelled in the description for the Defense Field Frigate.
--   The description for the Hgn Gun Turret should say "StaticDefense" instead of "StatiMinelayer".
--   There's a typo in "ShipTuning.xls". The string "RepairAbility" should be "MinelayerAbility" in the **Minelayer Ability** section.
--   'data\\scripts\\scar\\scar\_util.lua' contains many instances of poorly-formed strings.
--   The 'vgr\_prisonstation' (as well as its special sensors module) is missing an icon in 'shipicons.lua'.
--   If you zoom in real close to a ship, the level light source will shine through the model.
--   Level glare set using the [setGlareIntensity](FunctionsetGlareIntensity) function doesn't work with all graphics chipsets/drivers. See [this thread](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=94053)![http://forums.relicnews.com/showthread.php?t=94053](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png).
--   **Tech Sharing**
-    -   If you've researched, say, Battlecruisers or Destroyers and you transfer a ship with a Capital Module, your teammate benifits from your research and is able to build those ships.
--   **Badge Glitch**
-    -   (Not sure exactly how this works.) If you're in the GS lobby and a player has applied a badge you haven't downloaded yet, a different badge is displayed in its place.
--   **Players Dropping**
-    -   I suspect I've noticed that players drop frequently when I do very rapid zooms using the mouse wheel.
-    -   Players still drop and game desync all too frequently for other reasons.
--   **Game Loading**
-    -   Games often freeze in multiplayer when initially loading.
--   The function "SobGroup\_FillSubstract" is mispelled.
+Depends on the ability. See below...
 
- **Related Pages**
+  
+**Arguments**  
 
-[Elite modding taskforce: what needs to be figured out?](https://web.archive.org/web/*/http://forums.relicnews.com/showthread.php?t=29009)![http://forums.relicnews.com/showthread.php?t=29009](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png)
+**\<rShipTable\>:** this will generally be a reference **NewShipType**.  
+**\<sAbilityName\>:** the name of the ability.  
+**... :** Depends on the ability. See below...
 
-There are no comments on this page. [[Add comment](http://wiki.hw2.info/BugsReference?show_comments=1#comments)]
+  
 
-[Page History](http://wiki.hw2.info/BugsReference/history "Click to view recent edits to this page") :: [2007-03-06 22:11:37](http://wiki.hw2.info/BugsReference/revisions "Click to view recent revisions list for this page") [![XML](http://wiki.hw2.info/images/xml.png)](http://wiki.hw2.info/BugsReference/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [MiKail](MiKail) :: Search:
+------------------------------------------------------------------------
 
-[Valid XHTML 1.0 Transitional](http://validator.w3.org/check/referer)![http://validator.w3.org/check/referer](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png) :: [Valid CSS](http://jigsaw.w3.org/css-validator/check/referer)![http://jigsaw.w3.org/css-validator/check/referer](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png) :: Powered by [Wikka Wakka Wiki 1.1.6.1](http://wikka.jsnx.com/)![http://wikka.jsnx.com/](https://wiki.mozilla.org/resources/src/mediawiki.skinning/images/external-ltr.png)
+  
 
-Page was generated in 0.0899 seconds
+### Abilities
+
+  
+
+-   **MoveCommand**
+
+  
+
+**addAbility(\<rShip\>, "MoveCommand", \<bIsActive\>, \<bOneShot\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "MoveCommand", 1, 0)`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<bOneShot\>**: can the ship move only a total of one times (e.g., platforms)? (0 = no, 1 = yes)
+
+  
+  
+
+-   **CanDock**
+
+  
+
+**addAbility(\<rShip\>, "CanDock", \<bIsActive\>, \<bByPlayer\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "CanDock", 1, 0)`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<bByPlayer\>**: can the player issue this command (otherwise, it can only be triggered via scripting)? (0 = no, 1 = yes)
+
+  
+  
+
+-   **CanLaunch**
+
+  
+
+**addAbility(\<rShip\>, "CanLaunch")**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "CanLaunch")`
+
+  
+
+**Arguments**  
+
+No additional arguments.
+
+  
+  
+
+-   **ShipHold**
+
+  
+
+**addAbility(\<rShip\>, "ShipHold", \<bIsActive\>, \<fDropoffRate\>, \<iShipholdSize\>, \<sUnknown\>, \<sDockFamilyList\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "ShipHold", 1, 40, 10, "rallypoint", "Fighter, Corvette, Utility", 35, {Fighter = "12"}, {Corvette = "75"})`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active) <span class="notes">Note: this determines whether ships can dock and collectors come to this ship for resource dropoff. Also required for autolaunch.</span>  
+**\<fDropoffRate\>**: the number of RUs that can be unloaded here per second. <span class="notes">Note: for Hgn\_carrier/Vgr\_resourcecollector, 40 -\> 5 s, 4 -\> 50 s.</span>  
+**\<iShipholdSize\>**: the total number of ships that can dock within the shiphold.  
+**\<sEffectName\>**: the name of the effect to use for the rally point.  
+**\<sDockFamilies\>**: a comma-separated list of dock families that may stay in the shiphold when docked.  
+**\<fRepairRate\>**: the number of HP repaired per second (or per turn. dunno).  
+**\<tRepairException1\>** thru **\<tRepairException4\>**: exceptions that override \<fRepairRate\> for the specified dock family.
+
+  
+  
+
+-   **ParadeCommand**
+
+  
+
+**addAbility(\<rShip\>, "ParadeCommand", \<bIsActive\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "ParadeCommand", 1)`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
+
+  
+  
+
+-   **WaypointMove**
+
+  
+
+**addAbility(\<rShip\>, "WaypointMove")**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "WaypointMove")`
+
+  
+
+**Arguments**  
+
+No additional arguments.
+
+  
+  
+
+-   **CaptureCommand**
+
+  
+
+**addAbility(\<rShip\>, "CaptureCommand", \<bIsActive\>, \<fLatchOffset\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "CaptureCommand", 1, -50)`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fLatchOffset\>**: offset from target's latch point.
+
+  
+  
+
+-   **SalvageCommand**
+
+  
+
+**addAbility(\<rShip\>, "SalvageCommand", \<bIsActive\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "SalvageCommand", 1)`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)
+
+  
+  
+
+-   **HyperspaceCommand**
+
+  
+
+**addAbility(\<rShip\>, "HyperspaceCommand", \<bIsActive\>, \<fCostFactor\>, \<fCostMin\>, \<fCostMax\>, \<fRecoveryTime\>, \<fTransitTime\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "HyperSpaceCommand", 0, 1, 600, 1200, 0, 3)`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fCostFactor\>**: multiplier for the cost of hyperspace.  
+**\<fCostMin\>**: minimum RU cost of hyperspacing.  
+**\<fCostMax\>**: maximum RU cost of hyperspacing.  
+**\<fRecoveryTime\>**: hyperspace recovery time. <span class="notes">Note: this is kind of vague. -Mikail - this denotes time it takes till the ship responds to orders after arrival - Daton</span>  
+**\<fTransitTime\>** hyperspace transit time. <span class="notes">Note: this is kind of vague. -Mikail - this denotes time it takes for the ship to arrive at the destination once it starts moving - Daton</span>
+
+  
+  
+
+-   **CanAttack**
+
+  
+
+**addAbility("NewShipType", "CanAttack", \<bIsActive\>, \<iNumberOfShips\>, \<bKamikaze\>, \<bInterpolate\>, \<fSplitDelay\>, \<fDistanceMultiplier\>, \<sAttackFamilies\>, \<sAttackStyle\>, \<tStyleException1\>, ..., \<tStyleExceptionN\>)**  
+  
+**Example**  
+
+`addAbility(NewShipType, "CanAttack", 1, 1, 0, 0, 0.35, 1.5, "Fighter, Corvette, Frigate, Utility, SmallCapitalShip, BigCapitalShip", "Frontal", {Fighter = "MoveToTargetAndShoot"}, {Corvette = "MoveToTargetAndShoot"}, {Munition = "MoveToTargetAndShoot"}, {SubSystem = "FrontalVsSubSystem"})`  
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<iNumberOfShips\>**: the number of ships in micro formations that ships form in combat (a value of 2 would cause the fighters to break in pairs).  
+**\<bKamikaze\>**: can the ship use kamikaze tactics? <span class="notes">Note: evillejedi's hotkey functions enable the player to use this in game, see <a href="http://forums.relicnews.com/showthread.php?t=61049" class="ext">this thread</a>![http://forums.relicnews.com/showthread.php?t=61049](http://wiki.hw2.info/images/url.png).</span>  
+**\<bInterpolate\>**: can the ship interpolate targets?  
+**\<fSplitDelay\>**: the delay between formation splitting (in seconds).  
+**\<fDistanceMultiplier\>**: the distance multiplier from target before attack styles get control.  
+**\<sAttackFamilies\>**: a comma-separated list of attack families, in order of highest to lowest attack priority.  
+**\<sAttackStyle\>**: the default method (style) that the ship will use to engage all targets.  
+**\<StyleException1\>** thru **\<tStyleExceptionN\>**: exceptions that override \<sDefaultAttack\> for the specified family.
+
+  
+  
+
+-   **GuardCommand**
+
+  
+
+**addAbility(\<rShip\>, "GuardCommand", \<bIsActive\>, \<fGuardRadius\>, \<fGuardDistance\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "GuardCommand", 1, 3000, 1000)`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fGuardRadius\>**: the radius from the guarded ship within which an enemy ship fall for the guarding ship to pursue it.  
+**\<fGuardDistance\>**: the distance from the guarded ship that the guarding ship will hover.
+
+  
+  
+
+-   **Harvest**
+
+  
+
+**addAbility(\<rShip\>, "Harvest", \<bIsActive\>, \<fCapacity\>, \<fHarvestRate\>, \<fHarvestRadius\>)**
+
+  
+
+**Example**  
+
+`addAbility(NewShipType, "Harvest", 1, 300, 4, 8)`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fCapacity\>**: the ship can carry this many RUs before having to go unload.  
+**\<fHarvestRate\>**: the collector can harvest this many RUs per second.  
+**\<fHarvestRadius\>**: the distance from the resource object that the ship will hover while harvesting.
+
+  
+  
+
+-   **CanBuildShips**
+
+  
+
+**addAbility(\<rShip\>, "CanBuildShips", \<bIsActive\>, \<sBuildFamilies\>, \<sDisplayFamilies\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "CanBuildShips", 1, "Fighter_Vgr,  Corvette_Vgr,  Utility_Vgr,  Frigate_Vgr,  SubSystem_Vgr,  Platform_Vgr,  Shipyard_Vgr,  Probe_Vgr", "Utility,  Fighter,  Corvette,  Frigate,  Platform,  SubSystemModule,  SubSystemSensors,  Capital")`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<sBuildFamilies\>**: a comma-separated list of build families that the ship can build.  
+**\<sDisplayFamilies\>**: a comma-separated list of display families that the ship can build.
+
+  
+  
+
+-   **FormHyperspaceGateCommand**
+
+  
+
+**addAbility(\<rShip\>, "FormHyperspaceGateCommand", \<bIsActive\>, \<fEnterRadius\>, \<fExitRadius\>, \<fCostToLink\>, \<fCostToJump\>)**  
+  
+**Example**  
+
+`addAbility(NewShipType, "FormHyperspaceGateCommand", 1, 1000, 500, 1000, 0)`  
+
+  
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fEnterRadius\>**: the radius from the gate that ships will enter.  
+**\<fExitRadius\>**: the radius from the gate that ships will exit.  
+**\<fCostToLink\>**: the cost to link two gates.  
+**\<fCostToJump\>**: the cost to jump, per squadron.
+
+  
+  
+
+-   **HyperspaceViaGateCommand**
+
+  
+
+**addAbility(\<rShip\>, "FormHyperspaceGateCommand", \<bIsActive\>, \<fTransitTime\>, \<fCostMultiplier\>, \<fDamageMultiplier\>)**  
+  
+**Example**  
+
+`addAbility(NewShipType, "HyperspaceViaGateCommand", 1, 3, 1, 0.3)`  
+
+  
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fTransitTime\>**: hyperspace transit time.  
+**\<fCostMultiplier\>**: multiplier for the cost of using a gate. Multiply this by the gate's cost to work out how much using a gate costs.  
+**\<fDamageMultiplier\>**: damage due to gate destruction. Multiply this by the max health to ge the damage taken if we are in hyperspace and the gate blows up.
+
+  
+  
+
+-   **CanBeCaptured**
+
+  
+
+**addAbility(\<rShip\>, "CanBeCaptured", \<fCaptureTime\>, \<fSlowFactor\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "CanBeCaptured", 160, 0.1)`
+
+  
+
+**Arguments**  
+
+**\<fCaptureTime\>**: the amount of time it takes for the ship to be captured.  
+**\<fSlowFactor\>**: the ship is slowed by this factor when being captured.
+
+  
+  
+
+-   **CanBeSalvaged**
+
+  
+
+**addAbility(\<rShip\>, "CanBeSalvaged")**
+
+  
+
+**Example**
+
+  
+
+`` <span class="notes">Note: Function used in single player mission to salvage offline Mover. See file kpr\_mover\_salvage.ship for example. Also note that dock family is set to large salvage. not sure if that makes a difference to functionality though. -nyram</span>
+
+  
+
+**Arguments**  
+
+No additional arguments.
+
+  
+  
+
+-   **SensorPing**
+
+  
+
+**addAbility(\<rShip\>, "SensorPing", \<bIsActive\>, \<bInfinitePing\>, \<fPingDuration\>, \<fDetectionStrength\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "SensorPing", 0, 1, 10, 2.5)`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<bInfinitePing\>**: Set this to true if sensor-ping extends the ship's primary sensor range to infinity. Set this to false if the primary sensor range is only extended to the secondary sensor range.  
+**\<fPingDuration\>**: the amount of time the ping lasts (in seconds).  
+**\<fDetectionStrength\>**: the anti-cloak detection strength.
+
+  
+  
+
+-   **CanBeRepaired**
+
+  
+
+**addAbility(\<rShip\>, "CanBeRepaired")**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "CanBeRepaired")`
+
+  
+
+**Arguments**  
+
+No additional arguments.
+
+  
+  
+
+-   **RepairCommand**
+
+  
+
+**addAbility(\<rShip\>, "RepairCommand", \<bIsActive\>, \<fHoverDistance\>, \<fRepairRate\>, \<tRepairException1\>, ..., \<tRepairExceptionN\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "RepairCommand", 0, 500, 9, {SuperCap = "18",}, {Flagship = "18",})`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fHoverDistance\>**: the ship will remain this far from the target when not repairing.  
+**\<fRepairRate\>**: number of HP restored per turn (1 turn = 0.1 seconds).  
+**\<tRepairException1\>** thru **\<tRepairExceptionN\>**: overrides \<fRepairRate\> for the named dock family.
+
+  
+  
+
+-   **CloakAbility**
+
+  
+
+**addAbility(\<rShip\>, "CloakAbility", \<bIsActive\>, \<iCloakNumber\>, \<fCloakRadius\>, \<fEnergyCutoff\>, \<fEnergyUsage\>, \<fEnergyCost\>, \<fEnergyRegen\>, \<fEnergyMinimum\>)**
+
+  
+
+**Example**  
+
+`addAbility(NewShipType, "CloakAbility", 1, 2, 2000, 0, 1, 100, 0.6, 200)`  
+
+  
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<iCloakNumber\>**: value of cloaking. <span class="notes">note: this is kind of vague. -Mikail</span> <span class="notes">In tuning.xls, they say it is assessed against the enemy sensor detection strength to determine if the ship is detected -SunTzu</span>  
+**\<fCloakRadius\>**: the radius within which other ships will also be cloaked.  
+**\<fEnergyCutoff\>**: if the remaining energy is this much or lower, the ship will decloak.  
+**\<fEnergyUsage\>**: amount of energy used per second while cloaked.  
+**\<fEnergyCost\>**: amount of energy used to initiate cloak.  
+**\<fEnergyRegen\>**: amount of energy recharged per second.  
+**\<fEnergyMinimum\>**: minimum amount of energy required for the ship to cloak.
+
+  
+  
+
+-   **SpecialAttack**
+
+  
+
+**addAbility(\<rShip\>, "SpecialAttack", \<bIsActive\>, \<sAttackName\>)**
+
+  
+
+**Example**  
+
+`addAbility(NewShipType, "SpecialAttack", 0, "EMP")`  
+
+  
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<sAttackName\>**: the name of the special attack.
+
+  
+  
+
+-   **RetireAbility**
+
+  
+
+**addAbility(\<rShip\>, "RetireAbility", \<bIsActive\>, \<bDisabledByRace\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "RetireAbility", 1, 1)`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<bDisabledByRace\>**: is the ability disabled when in the possession of a player of another race? (0 = no, 1 = yes)
+
+  
+  
+
+-   **MinelayerAbility**
+
+  
+
+**addAbility(\<rShip\>, "MinelayerAbility", \<bIsActive\>, \<bTimeToLay\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "MinelayerAbility", 1, 3.5)`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<bTimeToLay\>**: the amount of time required to lay a mine (in seconds).  
+`` <span class="notes">Note: this ability must be enable if you want the ship able to shoot attackable missile</span>
+
+  
+  
+
+-   **DefenseFieldAbility**
+
+  
+
+**addAbility(\<rShip\>, "DefenseFieldAbility", \<bIsActive\>, \<bIsEngaged\>, \<fFieldRadius\>, \<fEnergyUsage\>, \<fEnergyCutoff\>, \<fEnergyCost\>, \<fEnergyRegen\>, \<fEnergyMinimum\>, \<sEffectName\>)**
+
+  
+
+**Example**  
+
+`addAbility(NewShipType, "DefenseFieldAbility", 1, 0, 1200, 200, 200, 1, 0.6, 0, "defensefield_sphere_spray")`  
+
+  
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<bIsEngaged\>**: is the defense field turned on by default? (0 = field begins off, 1 = field begins on)  
+**\<fFieldRadius\>**: the radius within which other ships will be defended.  
+**\<fEnergyUsage\>**: amount of energy.  
+**\<fEnergyCutoff\>**: if the remaining energy is \<=\[maximum - this\] , you can disengage manually the ability.  
+**\<fEnergyCost\>**: amount of energy used per second (if set to 1, it uses 10 per second).  
+**\<fEnergyRegen\>**: amount of energy recharged per second when ability is off.(if set to 1 it recharges 10 per second)  
+**\<fEnergyMinimum\>**: if the remaining energy is \>=\[maximum - this\] , you can engage the ability.  
+**\<sEffectName\>**: the name of the effect that determines the appearance of the field.
+
+  
+  
+
+-   **DefenseFieldShieldAbility**
+
+  
+
+**addAbility(\<rShip\>, "DefenseFieldShieldAbility", \<bIsActive\>, \<fShieldRadius\>, \<fFieldMultiplier\>, \<fNebulaMultiplier\>)**
+
+  
+
+**Example**  
+
+`addAbility(NewShipType, "DefenseFieldShieldAbility", 0, 1200, 0, 0)`  
+
+  
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<fShieldRadius\>**: the radius within which other ships are protected (should be the same as the \<fFieldRadius\> of the defense field ability.  
+**\<fDustCloudMultiplier\>**: the amount of damage the ship receives fron dust clouds is factored by this amount.  
+**\<fNebulaMultiplier\>**: the amount of damage the ship receives from nebulae is factored by this amount.
+
+  
+  
+
+-   **HyperspaceInhibitorAbility**
+
+  
+
+**addAbility(\<rShip\>, "HyperspaceInhibitorAbility", \<bIsActive\>, \<bInhibitorRadius\>)**
+
+  
+
+**Example**
+
+  
+
+`addAbility(NewShipType, "HyperspaceInhibitorAbility", 0, 12000)`
+
+  
+
+**Arguments**  
+
+**\<bIsActive\>**: is the ability active by default? (0 = inactive, 1 = active)  
+**\<bInhibitorRadius\>**: the radius within which other ships are affected by the ability.
+
+  
+  
+**Related Pages:**  
+
+[addShipAbility()](FunctionAddShipAbility.html)
+
+<a href="http://forums.relicnews.com/showthread.php?s=&amp;threadid=18156" class="ext">Information Provided by mecha</a>![http://forums.relicnews.com/showthread.php?s=&threadid=18156](http://wiki.hw2.info/images/url.png)
+
+[Function Reference](FunctionReference.html)
+
+<span id="comments"> </span>Comments \[[Hide comments/form](http://wiki.hw2.info/FunctionaddAbility?show_comments=0)\]
+
+<span id="comment_6"></span>Added function description.  
+Added <a href="http://wiki.hw2.info/CanAttack/edit" class="missingpage" title="Create this page">CanAttack</a> example.  
+Improved or added descriptions to almost all arguments for <a href="http://wiki.hw2.info/CanAttack/edit" class="missingpage" title="Create this page">CanAttack</a>, <a href="http://wiki.hw2.info/CloakAbility/edit" class="missingpage" title="Create this page">CloakAbility</a>, [DefenseFieldAbility](DefenseFieldAbility.html), and <a href="http://wiki.hw2.info/DefenseFieldShieldAbility/edit" class="missingpage" title="Create this page">DefenseFieldShieldAbility</a>.  
+Fixed double-double quote typo with ability names.  
+Fixed <a href="http://wiki.hw2.info/CloakAbility/edit" class="missingpage" title="Create this page">CloakAbility</a> example.
+
+-- [RangerHW](RangerHW.html) (2003-10-08 11:18:59)
+
+<span id="comment_15"></span>Fixed 3rd argument for <a href="http://wiki.hw2.info/CanAttack/edit" class="missingpage" title="Create this page">CanAttack</a>. Even though it's obsolete, it's still in there. Info from original post by Mecha.
+
+-- <a href="http://wiki.hw2.info/TmPhoenix/edit" class="missingpage" title="Create this page">TmPhoenix</a> (2003-10-12 15:33:48)
+
+<span id="comment_87"></span>Is the <a href="http://wiki.hw2.info/CanAttack/edit" class="missingpage" title="Create this page">CanAttack</a> ability limited to eight exceptions?
+
+-- [MiKail](MiKail.html) (2004-01-24 18:23:13)
+
+<span id="comment_88"></span>Where can I find a full list of abilities?
+
+-- [MiKail](MiKail.html) (2004-01-24 18:50:06)
+
+<span id="comment_253"></span>Can't change the [DefenseFieldAbility](DefenseFieldAbility.html). There are errors in it. Here are the correct arguments:  
+1. Ability Enabled By Default (Boolean)  
+2. Field On By Default (Boolean)  
+3. Radius to Defend Other Ships  
+4. Energy Reserve (Energy available in storage)  
+5. Min Energy Before Enabled (Minimum amount of energy needed before the ship can turn on the field.)  
+6. Energy Consumption Rate (Amount of energy used per unit time to maintain the field.)  
+7. Recharge Rate (Amount of energy recharged per unit time.)  
+8. Unknown  
+9. Effect File Name (Determines the appearance of the field based.)
+
+-- [PaulTWang](PaulTWang.html) (2004-10-24 21:24:21)
+
+<span id="comment_254"></span>I just realized how strangely the developer programmed this ability. Read the [DefenseFieldAbility](DefenseFieldAbility.html) comment page for my updated list.
+
+-- [PaulTWang](PaulTWang.html) (2004-10-24 22:22:04)
+
+<span id="comment_323"></span>[DefenseFieldAbility](DefenseFieldAbility.html) now corrected
+
+-- AMontpellier-152-1-41-49.w81-251.abo.wanadoo.fr (2005-11-15 11:27:53)
+
+<span id="comment_344"></span>Removed the hesitation about kamikaze attacks. They do work.
+
+-- [SunTzu](SunTzu.html) (2006-01-18 15:23:46)
+
+<span id="comment_470"></span>While tweaking cloaking on a ship, I noticed the \<fEnergyCutoff\> on <a href="http://wiki.hw2.info/CloakAbility/edit" class="missingpage" title="Create this page">CloakAbility</a> is wrong. It should be \<fMaxEnergy\> or something similar.
+
+-- <a href="http://wiki.hw2.info/PaulDiederich/edit" class="missingpage" title="Create this page">PaulDiederich</a> (2006-05-12 21:00:23)
+
+[Page History](http://wiki.hw2.info/FunctionaddAbility/history "Click to view recent edits to this page") :: [2007-09-01 13:12:41](http://wiki.hw2.info/FunctionaddAbility/revisions "Click to view recent revisions list for this page") [<img src="http://wiki.hw2.info/images/xml.png" width="36" height="14" alt="XML" />](http://wiki.hw2.info/FunctionaddAbility/revisions.xml "Click to view recent page revisions in XML format.") :: Owner: [NickersonM](NickersonM.html) :: Search:
+
+<a href="http://validator.w3.org/check/referer" class="ext">Valid XHTML 1.0 Transitional</a>![http://validator.w3.org/check/referer](http://wiki.hw2.info/images/url.png) :: <a href="http://jigsaw.w3.org/css-validator/check/referer" class="ext">Valid CSS</a>![http://jigsaw.w3.org/css-validator/check/referer](http://wiki.hw2.info/images/url.png) :: Powered by <a href="http://wikka.jsnx.com/" class="ext">Wikka Wakka Wiki 1.1.6.1</a>![http://wikka.jsnx.com/](http://wiki.hw2.info/images/url.png)
+
+Page was generated in 0.3109 seconds
