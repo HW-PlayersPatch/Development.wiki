@@ -1,7 +1,3 @@
-# Comments
-## Comments
-### Comments
-
 * test  
     * test  
         * test
@@ -712,6 +708,7 @@ No additional arguments.
 
 [Function Reference](FunctionReference)
 
+# Comments
  Comments \[[Hide comments/form](FunctionaddAbility?show_comments=0)\]
 
 Added function description.  
