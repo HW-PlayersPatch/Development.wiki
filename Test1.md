@@ -1,7 +1,5 @@
 Homeworld 2 : [FunctionaddAbility](FunctionaddAbility)
 
-**[Search](search?q=Homeworld&type=Wikis)** :: 
-
 **[Function Reference](FunctionReference)** :: [Scope Reference](ScopeReference) :: [Variable Reference](VariableReference)
 
 **addAbility(\<rShipTable\>, \<sAbilityName\>, ...see Abilities...)**  
