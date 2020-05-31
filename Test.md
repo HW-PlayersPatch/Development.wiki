@@ -1,3 +1,5 @@
+See [this thread](http://forums.relicnews.com/showthread.php?t=89346)![http://forums.relicnews.com/showthread.php?t=89346](url.png).
+
 Homeworld Remastered Karos Graveyard : [AddShipAbility](AddShipAbility.html)
 
 **[Function Reference](FunctionReference.html)** :: [Scope Reference](ScopeReference.html) :: [Variable Reference](VariableReference.html)
