@@ -1,4 +1,4 @@
-**[Home](Home)
+**[Home](Home)**  
 **[Search](https://github.com/hwrm/KarosGraveyard/search?q=Homeworld&type=Wikis)**  
 **[Function Reference](FunctionReference)**  
 **[Scope Reference](ScopeReference)**  
