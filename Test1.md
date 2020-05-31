@@ -1,4 +1,4 @@
-**Homeworld Remastered** : [AddShipAbility](AddShipAbility.html)
+**Homeworld Remastered Karos Graveyard** : [AddShipAbility](AddShipAbility.html)
 
 It works like [AddSubSystemAbility](http://wiki.hw2.info/AddSubSystemAbility/edit "Create this page") but for ships. (See hyperspace module .sub file)
 
