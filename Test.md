@@ -20,10 +20,6 @@ addAbility(NewShipType, "CanDock", 1, 0)
 
 \ backslash  
 ` backtick  
-* asterisk  
-+ plus sign  
-- minus sign (hyphen)  
-. dot  
 ! exclamation mark  
 
 - [x] this is a complete item
