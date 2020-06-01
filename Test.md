@@ -11,3 +11,6 @@ addAbility(NewShipType, "CanDock", 1, 0)
 ```
 
 Testing @Cloaked
+
+@cloaked2222
+@Cloaked2222
