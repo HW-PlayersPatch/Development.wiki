@@ -1,4 +1,4 @@
-## HWR v2.1 HW1 Research Tree
+## HWR v2.1
 ```
 No Research: Scout, Repair Corvette, Resource Collector, Resource Controller, Research Ship, Probe
 
