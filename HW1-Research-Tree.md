@@ -29,3 +29,7 @@ Capital Ship Drive: Support Frigate
 			Super-Heavy Chassis: Destroyer (requires Ion Cannons too)
 				Heavy Guns: Heavy Cruiser
 ```
+
+## HW1C
+Created by EatThePath, I'm sure its for v1.05
+![image](https://user-images.githubusercontent.com/18016573/84614251-856a8e80-ae93-11ea-8bd0-d48327603635.png)
