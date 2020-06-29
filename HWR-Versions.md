@@ -32,3 +32,7 @@ _2015 Internal Beta_
 _2016 Internal Beta_
 * Steam Library->Homeworld Remastered Patch Beta->Properties->BETAS->"beta - "
 * Per BitVenom always use the beta dropdown. When you don't it goes to an older build (Version 2.0, Build Number 1833, Changelist Number 1210192).
+
+
+# Old Version Files
+- [DepotDownloader](https://github.com/SteamRE/DepotDownloader) Tool for retrieving previous versions of a Steam repository, such as older .big files.
