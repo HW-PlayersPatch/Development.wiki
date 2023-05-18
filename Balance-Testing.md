@@ -1,5 +1,5 @@
 ## Methods
-https://karosgraveyard.fandom.com/wiki/Balance_Testing
+https://github.com/HWRM/KarosGraveyard/wiki/Balance-Testing
 
 ## Swarm Testing
 _Matchups_
