@@ -1,5 +1,5 @@
 If releasing a test build:
-* Update config.txt and playerspatch_buildnumber.lua and GameRulesName. Update the build number, and add "Players Patch Test".
+* Update the build number and add "Players Patch Test" in the following files: config.txt playerspatch_buildnumber.lua deathmatch.lua deathmatchhw1.lua deathmatchhw2.lua 
 
 When releasing a new version:
 * Search for !!! in code, this indicates something needs work.
@@ -10,7 +10,7 @@ When releasing a new version:
 * Run script to generate Production Time files.
 * Test starting a SP mission and a Skirmish game.
 * Test a couple MP games online for syncs.
-* Update config.txt and playerspatch_buildnumber.lua and GameRulesName. Update the build number, and remove "Test".
+* Update the build number and remove "Test" in the following files: config.txt playerspatch_buildnumber.lua deathmatch.lua deathmatchhw1.lua deathmatchhw2.lua
 * Create build change list
 * Update full change list
 * Update Steam
@@ -19,4 +19,4 @@ When releasing a new version:
 * Update balance files
 * Pull dev into master as a build release.
 * Increment the build number on dev, to prep for the next build.
-* Update config.txt and playerspatch_buildnumber.lua and GameRulesName. Update the build number, and add "Players Patch Test".
+* Update the build number and add "Players Patch Test" in the following files: config.txt playerspatch_buildnumber.lua deathmatch.lua deathmatchhw1.lua deathmatchhw2.lua
